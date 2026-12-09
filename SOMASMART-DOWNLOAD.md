@@ -8,3 +8,5 @@ Use GitHub Code > Download ZIP to download this entire repository in one file. E
 The application is a development release, with textbooks, complete curriculum coverage, administration fixes and device acceptance unfinished.
 
 Git history, installed dependencies, temporary acquisition files and generated builds are excluded. Builds can be regenerated from source.
+
+The consolidated project report is available in SomaSmart-project-report.pdf at the repository root.
