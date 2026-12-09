@@ -1,0 +1,546 @@
+{
+  "practice-mkalama-2025-f1-kiswahili-732fe7fb783ed01c-q9-b": {
+    "type": "short",
+    "answerKey": "Shule yetu ina vifaa vya thamani.",
+    "feedbackExplanation": "Thamani ni ubora au gharama ya kitu; samani ni vifaa vya ndani kama meza na viti. Katika muktadha uliowekwa hapa, neno linalotakiwa ni thamani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kwa zoezi hili, mwandishi anakusudia kusema vifaa vina ubora au gharama kubwa. Sahihisha neno linalokosewa kwa maana hiyo. Huu ni muktadha wa ziada; samani lenyewe ni neno halali."
+  },
+  "practice-necta-ftna-2025-kiswahili-b58af0443afab32f-q6-ii": {
+    "type": "short",
+    "answerKey": "Kosa: Rete. Sentensi sahihi: Lete hicho kitabu.",
+    "feedbackExplanation": "Kitenzi sanifu cha kuamuru mtu kuleta kitu ni lete; sauti /l/ imebadilishwa kuwa /r/ katika chanzo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Tumia swali kama lilivyochapishwa. Jibu hili lina mwongozo huru wa SomaSmart na pointi moja ya mazoezi."
+  },
+  "practice-necta-ftna-2025-kiswahili-b58af0443afab32f-q6-iii": {
+    "type": "short",
+    "answerKey": "Kosa: mwanainji. Sentensi sahihi: Mimi ni mwananchi wa Tanzania.",
+    "feedbackExplanation": "Neno sanifu hutokana na mwana na nchi; mwananchi hutaja raia wa nchi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Tumia swali kama lilivyochapishwa. Jibu hili lina mwongozo huru wa SomaSmart na pointi moja ya mazoezi."
+  },
+  "practice-necta-ftna-2025-kiswahili-b58af0443afab32f-q6-iv": {
+    "type": "short",
+    "answerKey": "Kosa: anakaaga. Sentensi sahihi: Mama anakaa jikoni anapopika.",
+    "feedbackExplanation": "Katika uandishi huu sanifu, kiendelezi -ga kimeongezwa bila kuhitajika katika kitenzi anakaa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Tumia swali kama lilivyochapishwa. Jibu hili lina mwongozo huru wa SomaSmart na pointi moja ya mazoezi."
+  },
+  "practice-necta-ftna-2025-kiswahili-b58af0443afab32f-q6-v": {
+    "type": "short",
+    "answerKey": "Mtu huyu anaugua. Pia anaumwa ni matumizi yanayokubalika katika baadhi ya miktadha ya maradhi.",
+    "feedbackExplanation": "Kuugua hutaja hali ya kuwa mgonjwa kwa uwazi. Anaumwa pia hutumika kwa maana hiyo, hivyo usidai kuwa sentensi ya kwanza haina maana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: andika sentensi nyingine yenye maana ileile kwa kutumia kitenzi kuugua. Jibu hili ni zoezi la matumizi ya kisawe; halidai kuwa anaumwa ni kosa katika kila muktadha."
+  },
+  "practice-necta-ftna-2025-kiswahili-b58af0443afab32f-q6-vi": {
+    "type": "short",
+    "answerKey": "Kosa: fiatu. Sentensi sahihi: Nipe viatu nivae.",
+    "feedbackExplanation": "Wingi wa kiatu ni viatu, wenye kiambishi vi-, hivyo /f/ irejeshwe kuwa /v/.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Tumia swali kama lilivyochapishwa. Jibu hili lina mwongozo huru wa SomaSmart na pointi moja ya mazoezi."
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-i": {
+    "type": "mcq",
+    "answerKey": "Salamu, mavazi na vyakula",
+    "feedbackExplanation": "Salamu na maneno yanayohusu mavazi na vyakula hudhihirisha mila na namna ya maisha ya jamii.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Vyakula, kilimo na mavazi",
+      "Salamu, mavazi na vyakula",
+      "Nyimbo, unasibu na mavazi",
+      "Mavazi, mali na vyakula"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-ii": {
+    "type": "mcq",
+    "answerKey": "Kiimbio, mkazo, matamshi na lafudhi sahihi",
+    "feedbackExplanation": "Chaguo lililochapishwa lina tahajia Kiimbio; istilahi inayokusudiwa ni kiimbo. Kiimbo, mkazo, matamshi na lafudhi vinahusu namna ya kutamka lugha.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Kiimbo, mkazo, matamshi na aina za maneno",
+      "Kiimbo, mkazo, lafudhi na aina ya jamii",
+      "Kiimbo, mkazo, matamshi na aina ya wasikilizaji",
+      "Kiimbio, mkazo, matamshi na lafudhi sahihi"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-iii": {
+    "type": "mcq",
+    "answerKey": "Sintaksia",
+    "feedbackExplanation": "Sintaksia huchunguza namna maneno yanavyopangwa na kuhusiana katika tungo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Sintaksia",
+      "Fonolojia",
+      "Mofolojia",
+      "Semantiki"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-iv": {
+    "type": "mcq",
+    "answerKey": "Mazungumzo",
+    "feedbackExplanation": "Mazungumzo ni kubadilishana au kutoa maelezo ya mdomo kwa lugha ya kawaida.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Majadiliano",
+      "Mazungumzo",
+      "Mawasilano",
+      "Makubaliano"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-v": {
+    "type": "mcq",
+    "answerKey": "Nukta pacha (:)",
+    "feedbackExplanation": "Nukta pacha zinaweza kutanguliza tungo inayofafanua au kutoa sababu ya tungo iliyotangulia. Tumia alama hiyo kwa uhusiano huo wa maana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Nukta (.)",
+      "Nukta pacha (:)",
+      "Mkato (,)",
+      "Alama ya mshangao (!)"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-vi": {
+    "type": "mcq",
+    "answerKey": "Nomino za pekee",
+    "feedbackExplanation": "Nomino za pekee hutaja majina maalumu kama Asha au Tanzania.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Nomino dhahania",
+      "Nomino za kawaida",
+      "Nomino za pekee",
+      "Nomino za jamii"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-vii": {
+    "type": "mcq",
+    "answerKey": "Nne",
+    "feedbackExplanation": "Gawa neno kuwa shu-ru-ti-shwa. Kila fungu hutamkika kama silabi moja.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Moja",
+      "Kumi",
+      "Sita",
+      "Nne"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-viii": {
+    "type": "mcq",
+    "answerKey": "Wahidiya",
+    "feedbackExplanation": "Kamusi ya Kiswahili Sanifu hutumia Kiswahili kufafanua maneno ya Kiswahili, hivyo ni ya lugha moja.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Mahuluti",
+      "Wahidiya",
+      "Thaniya",
+      "Kamusi ya semi"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-ix": {
+    "type": "mcq",
+    "answerKey": "Lafudhi yake",
+    "feedbackExplanation": "Lafudhi ni namna ya matamshi inayoweza kuonesha athari ya lugha ya kwanza au eneo la msemaji.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Kushuka na kupanda kwa sauti yake",
+      "Mkazo wa sauti yake",
+      "Lafudhi yake",
+      "Uongeaji wa taratibu"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q1-x": {
+    "type": "mcq",
+    "answerKey": "Fu",
+    "feedbackExplanation": "Mwa-na-fu-nzi lina silabi nne, na mkazo wa kawaida huangukia fu, silabi ya pili kutoka mwisho.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama za kipengele hiki zimewekwa kwa mgawanyo huru wa SomaSmart.",
+    "options": [
+      "Mwa",
+      "Nzi",
+      "Fu",
+      "Na"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q2": {
+    "type": "matching",
+    "answerKey": {
+      "i": "C. Tahajia ya neno",
+      "ii": "A. Kidahizo",
+      "iii": "B. Kitomeo",
+      "iv": "E. Etemolojia ya neno",
+      "v": "F. Vibadala vya vidahizo"
+    },
+    "feedbackExplanation": "Tahajia huhusu maandishi ya neno; kidahizo ni neno linalofafanuliwa; kitomeo ni neno pamoja na taarifa zake; etimolojia hueleza asili; vibadala ni maumbo yanayotofautiana kidogo yenye maana inayolingana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Alama kwa kila jozi ni mgawanyo huru wa SomaSmart.",
+    "options": [
+      "A. Kidahizo",
+      "B. Kitomeo",
+      "C. Tahajia ya neno",
+      "D. Kamusi",
+      "E. Etemolojia ya neno",
+      "F. Vibadala vya vidahizo",
+      "G. Homonimu"
+    ]
+  },
+  "practice-moshi-f1-2026-kiswahili-f2fa06ae74512159-q4-iv": {
+    "type": "short",
+    "answerKey": "Wakulima wamepata fedha nyingi mwaka huu kutokana na kupata mavuno mengi.",
+    "feedbackExplanation": "Mwaka huu, fedha nyingi na mavuno mengi zina upatanisho unaofaa. Orodha iliyochapishwa ina na ya ziada baada ya kuweka sentensi yenye maana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kwa zoezi hili, ruhusiwa kuacha neno na lililo la ziada katika orodha. Tumia maneno mengine yote kujenga sentensi yenye maana."
+  },
+  "page-items-source-03da68ba284ee25f-5addfdc00046b379": {
+    "type": "short",
+    "answerKey": "Viunganishi.",
+    "feedbackExplanation": "Maneno kama na, lakini na au huunganisha maneno, virai au vishazi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: jibu kipengele 2(a)(iv) kwa kuandika jina la aina ya neno, hata kama jina hilo limeachwa katika Orodha B."
+  },
+  "page-items-source-03da68ba284ee25f-b912a806daa1f657": {
+    "type": "short",
+    "answerKey": "Sisi tuna wimbo; tunaweza kuuimba au kuutumia katika tukio.",
+    "feedbackExplanation": "Kiambishi tu- kinaonesha nafsi ya kwanza wingi na tuna huonesha kuwa na kitu. Katika muktadha huu hakuna haja ya kubuni maana ya pili.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: badala ya kudai maana mbili bila muktadha, eleza maana ya kawaida ya tungo Tuna wimbo."
+  },
+  "page-items-source-03da68ba284ee25f-744dfc652343d4ae": {
+    "type": "short",
+    "answerKey": "Nomino.",
+    "feedbackExplanation": "Wanafunzi hutaja kundi la watu wanaosoma.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani katika nakala hii. Kwa zoezi hili, ainisha neno Wanafunzi katika sentensi iliyochapishwa."
+  },
+  "page-items-source-03da68ba284ee25f-f6635277d711c092": {
+    "type": "short",
+    "answerKey": "Kitenzi.",
+    "feedbackExplanation": "Alifundisha hutaja tendo lililofanywa na mwalimu katika wakati uliopita.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani katika nakala hii. Kwa zoezi hili, ainisha neno alifundisha katika sentensi iliyochapishwa."
+  },
+  "page-items-source-03da68ba284ee25f-bf7f65772ec58ceb": {
+    "type": "short",
+    "answerKey": "Kihisishi.",
+    "feedbackExplanation": "Oh! huonesha hisia ya mshangao au masikitiko.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani katika nakala hii. Kwa zoezi hili, ainisha neno Oh! katika sentensi iliyochapishwa."
+  },
+  "page-items-source-03da68ba284ee25f-5e5a2f9e2eb057c2": {
+    "type": "short",
+    "answerKey": "Kivumishi kioneshi.",
+    "feedbackExplanation": "Hao hufafanua nomino watoto kwa kuwaonesha watoto fulani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani katika nakala hii. Kwa zoezi hili, ainisha neno hao katika sentensi iliyochapishwa."
+  },
+  "page-items-source-03da68ba284ee25f-24d30e96f3e363b3": {
+    "type": "short",
+    "answerKey": "Kiunganishi.",
+    "feedbackExplanation": "Lakini huunganisha vishazi huku ikionesha ukinzani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani katika nakala hii. Kwa zoezi hili, ainisha neno lakini katika sentensi iliyochapishwa."
+  },
+  "page-items-source-06306010d99b6063-20e12ecc699f2719": {
+    "type": "short",
+    "answerKey": "Zote nne ni kanuni zinazofaa.",
+    "feedbackExplanation": "Matamshi sahihi, mpangilio wa mawazo, uelewa wa muundo wa matukio na matumizi sahihi ya lugha vyote husaidia usimulizi kueleweka.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: badala ya kuchagua kanuni isiyo sahihi wakati zote zinaweza kufaa, eleza kama kanuni zote nne zinafaa na toa sababu."
+  },
+  "page-items-source-0b1b118a81062c00-23a1b3144522c078": {
+    "type": "short",
+    "answerKey": "Lugha hufunzwa katika jamii na kupitishwa kutoka kizazi kimoja hadi kingine.",
+    "feedbackExplanation": "Mtu hujifunza lugha anayokutana nayo katika mazingira yake. Unasibu, kwa maana yake ya kitaaluma, huhusu kutokuwapo uhusiano wa lazima kati ya umbo la neno na maana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: eleza sifa ya lugha inayooneshwa na mtu kujifunza lugha katika jamii. Jibu kwa maelezo badala ya kuchagua herufi; chaguo zilizopo hazitaji sifa hiyo kwa uwazi."
+  },
+  "page-items-source-0b1b118a81062c00-9c622642b4bff0cf": {
+    "type": "short",
+    "answerKey": "Ashura amenenepa siku hizi.",
+    "feedbackExplanation": "Amenenepa hutaja kwa uwazi kuongezeka unene wa mwili. Amenona pia hutumiwa kumhusu mtu katika matumizi fulani, hivyo tofauti ihukumiwe kwa muktadha.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: andika sentensi hii upya kwa kutumia kitenzi kunenepa katika wakati uliotumika. Hili ni zoezi la uteuzi wa neno, bila kudai kuwa amenona ni kosa la lazima kila mahali."
+  },
+  "page-items-source-0b1b118a81062c00-c1689ae9bea80244": {
+    "type": "short",
+    "answerKey": "Sentensi inaweza kuwa sahihi. Maana yake ni kwamba mama ametoka mahali pake pa kazi.",
+    "feedbackExplanation": "Kazini huonesha mahali alipoondoka. Hakuna kosa la kisarufi linalolazimika kutokana na tungo iliyotolewa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: tathmini kama sentensi hii ina kosa la lazima, kisha eleza maana yake ya kawaida. Usibadilishe kusudi lake kwa kuongeza muktadha usioandikwa."
+  },
+  "page-items-source-2fa48337ba0b876a-f625734a81e2001e": {
+    "type": "short",
+    "answerKey": "Kivumishi kioneshi (V).",
+    "feedbackExplanation": "Wale hufafanua na kuonesha wanafunzi fulani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa haupo katika nakala hii. Kwa zoezi hili, ainisha neno wale katika sentensi iliyochapishwa."
+  },
+  "page-items-source-2fa48337ba0b876a-dd2e22f12e599aa2": {
+    "type": "short",
+    "answerKey": "Nomino (N).",
+    "feedbackExplanation": "Uvuvi hutaja shughuli au hali inayotokana na kuvua.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa haupo katika nakala hii. Kwa zoezi hili, ainisha neno Uvuvi katika sentensi iliyochapishwa."
+  },
+  "page-items-source-2fa48337ba0b876a-ce34226c09046eec": {
+    "type": "short",
+    "answerKey": "Kiwakilishi kirejeshi (W).",
+    "feedbackExplanation": "Ambao hurejelea watu wanaoelezwa kuwa washiriki.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa haupo katika nakala hii. Kwa zoezi hili, ainisha neno Ambao katika sentensi iliyochapishwa."
+  },
+  "page-items-source-2fa48337ba0b876a-80ea29e0c5183f2d": {
+    "type": "short",
+    "answerKey": "Kiunganishi (U).",
+    "feedbackExplanation": "Lakini huunganisha sehemu mbili za sentensi zenye ukinzani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa haupo katika nakala hii. Kwa zoezi hili, ainisha neno lakini katika sentensi iliyochapishwa."
+  },
+  "page-items-source-2fa48337ba0b876a-5f8ba6f4ef8bb4f7": {
+    "type": "short",
+    "answerKey": "Kitenzi (T).",
+    "feedbackExplanation": "Unapendwa hueleza hali ya kupendwa kwa mchezo katika kauli ya kutendwa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa haupo katika nakala hii. Kwa zoezi hili, ainisha neno unapendwa katika sentensi iliyochapishwa."
+  },
+  "page-items-source-2fa48337ba0b876a-c1ddeabe91870834": {
+    "type": "short",
+    "answerKey": "Ukanushi.",
+    "feedbackExplanation": "Kiambishi si- katika sikukuona hukanusha tendo la kuona katika nafsi ya kwanza umoja.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kwa zoezi hili, mofimu lengwa ni si- katika sikukuona; mstari unaoibainisha hauonekani kwenye nakala."
+  },
+  "page-items-source-2fa48337ba0b876a-ecbaac67efd5f0a7": {
+    "type": "short",
+    "answerKey": "Wakati uliopita.",
+    "feedbackExplanation": "-li- katika walioadhibiwa huonesha kuwa tendo la kuadhibiwa lilitokea zamani.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kwa zoezi hili, mofimu lengwa ni -li- katika walioadhibiwa; hii ni sehemu iliyoteuliwa na SomaSmart kwa kukosekana mstari katika nakala."
+  },
+  "page-items-source-3d5d0eb5d242995d-eaf90b7ecd1da66b": {
+    "type": "short",
+    "answerKey": "Lugha ya mazungumzo na lugha ya maandishi.",
+    "feedbackExplanation": "Lugha inaweza kuwasilishwa kwa kuzungumza na kwa kuandika; sauti, umbo, mpangilio na maana ni maeneo ya uchambuzi wa sarufi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: taja namna kuu mbili za uwasilishaji wa lugha kwa kuandika majibu. Chaguo zilizochapishwa hazitoi jozi hiyo."
+  },
+  "page-items-source-3d5d0eb5d242995d-a3f3c551ba87fddf": {
+    "type": "short",
+    "answerKey": "Fonolojia, mofolojia, sintaksia na semantiki.",
+    "feedbackExplanation": "Fonolojia huchunguza sauti; mofolojia maumbo ya maneno; sintaksia miundo ya tungo; semantiki maana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mchoro haupo katika nakala. Kwa zoezi hili, andika matawi manne ya sarufi na uhusishe kila moja na eneo lake la uchunguzi."
+  },
+  "page-items-source-3d5d0eb5d242995d-498eabc74a83b135": {
+    "type": "short",
+    "answerKey": "Kamati ya Mahafali, Shule ya Sekondari Amani, S.L.P. 10, Iringa. 1 Juni 2026. Ndugu John Saganda, S.L.P. 344, Iringa. Tunakualika katika mahafali ya shule yetu yatakayofanyika tarehe 15 Juni 2026 saa nne asubuhi katika ukumbi wa shule. Tafadhali thibitisha ushiriki wako kwa katibu wa kamati kabla ya tarehe 10 Juni. Tunatarajia kuwa pamoja nawe. Wako, Asha Juma, Katibu wa Kamati.",
+    "feedbackExplanation": "Barua inatambulisha mwalikaji, mwalikwa, tukio, tarehe, saa na mahali. Jibu lingine lenye taarifa zote zilizotolewa na mpangilio unaofaa linakubalika.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: barua rejea haipo. Kwa zoezi la ziada, tumia mahafali ya Shule ya Sekondari Amani, S.L.P. 10 Iringa, tarehe 15 Juni 2026 saa nne asubuhi katika ukumbi wa shule. Mwalike John Saganda, S.L.P. 344 Iringa. Andika kama katibu Asha Juma tarehe 1 Juni 2026; mwombe athibitishe kabla ya 10 Juni. Taarifa hizi zimebuniwa na SomaSmart kwa mazoezi."
+  },
+  "page-items-source-5b425b06adb64822-3e0e627e7ef19877": {
+    "type": "short",
+    "answerKey": "Sentensi ni sahihi: Nyinyi nyote njooni hapa.",
+    "feedbackExplanation": "Nyinyi ni nafsi ya pili wingi, nyote huihusisha kila mtu katika kundi, na njooni ni amri inayolielekea kundi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: tathmini upatanisho wa sentensi Nyinyi nyote njooni hapa. Usichukulie kuwa ina kosa kwa sababu tu imewekwa kwenye orodha ya kusahihisha."
+  },
+  "page-items-source-5b425b06adb64822-d088656c74e78d78": {
+    "type": "short",
+    "answerKey": "Sentensi ni sahihi: Asha anapeleka au anagawa vitabu katika shule mbalimbali.",
+    "feedbackExplanation": "Anasambaza hueleza kitendo cha kupeleka vitu kwenye maeneo kadhaa; mashuleni huonesha maeneo hayo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: eleza kama sentensi ina kosa la lazima na toa maana yake ya kawaida."
+  },
+  "page-items-source-5b425b06adb64822-b912a806daa1f657": {
+    "type": "short",
+    "answerKey": "Kutokana na mapungufu tuliyoyaona, hatuna budi kufanya kazi kwa bidii.",
+    "feedbackExplanation": "Hatuna budi humaanisha tunalazimika. Kutokana na huweka sababu ya kufanya kazi kwa bidii kwa uwazi zaidi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: andika sentensi kwa kuonesha sababu kwa uwazi, ukitumia kutokana na. Hili ni zoezi la ufafanuzi wa mtindo; halichukulii kauli hatuna budi kuwa kosa."
+  },
+  "page-items-source-5b425b06adb64822-43560241a460523e": {
+    "type": "short",
+    "answerKey": "Ukanushi katika nafsi ya kwanza umoja.",
+    "feedbackExplanation": "Sitaki hukanusha nataka; si- hubeba ukanushi wa nafsi hiyo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, eleza dhima ya si- katika sitaki."
+  },
+  "page-items-source-5b425b06adb64822-cad498a4ca47edf6": {
+    "type": "short",
+    "answerKey": "Yambwa ya ngeli ya KI-VI, umoja.",
+    "feedbackExplanation": "-ki- hurejelea kitu kilichoondolewa, kama kitabu, badala ya kufafanua mtendaji.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, eleza dhima ya -ki- katika amekiondoa."
+  },
+  "page-items-source-5b425b06adb64822-d154980243bf3ac0": {
+    "type": "short",
+    "answerKey": "Urejeshi wa tendo kwa mtendaji.",
+    "feedbackExplanation": "-ji- huonesha kuwa kitendo kimemrudia mhusika mwenyewe.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, eleza dhima ya -ji- katika wamejiua."
+  },
+  "page-items-source-5b425b06adb64822-8494ac362d4e04ec": {
+    "type": "short",
+    "answerKey": "Hali timilifu, yaani tendo limekamilika.",
+    "feedbackExplanation": "-me- huonesha tendo lililokamilika lenye uhusiano na wakati wa sasa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, eleza dhima ya -me- katika umesoma."
+  },
+  "page-items-source-5b425b06adb64822-45ad97e6518bca80": {
+    "type": "short",
+    "answerKey": "Kiambishi cha nomino kinachohusishwa na ngeli ya LI-YA.",
+    "feedbackExplanation": "Mazungumzo hutumia upatanisho wa YA, kama mazungumzo haya yamekamilika; ma- ni sehemu ya uundaji wake wa nomino.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, eleza dhima ya ma- katika mazungumzo."
+  },
+  "page-items-source-717d2c58c84d3963-2166e794dd6a1cac": {
+    "type": "short",
+    "answerKey": "Tuvute makasia, wenzangu, safari tuende pamoja!\nBahari ina mawimbi, macho mbele tusiache.\nTuvute kwa mpigo mmoja, mashua isonge salama.\nMmoja akichoka apumzike, mwenzake amsaidie.\nEwe nahodha tupe njia, tusikilize maelekezo.\nMawingu yakikusanyika, tuchunguze hali ya anga.\nTuvute makasia, wenzangu, safari tuende pamoja!\nVifaa vya uokozi tuvae, maisha yetu ni ya thamani.\nTusiache mwenzetu nyuma, tufikie ufukoni pamoja.\nNgoma ya sauti na makasia, itutie moyo safarini.\nTuvute makasia, wenzangu, safari tuende pamoja!",
+    "feedbackExplanation": "Kimai ni wimbo unaohusishwa na mabaharia au shughuli za baharini. Mfano huu una maudhui ya safari ya majini, uongozi, ushirikiano na mkarara unaoweza kuimbwa kwa pamoja.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kimai ni aina ya wimbo wa mabaharia. Tunga wimbo mfupi wa takribani nusu ukurasa kuhusu safari au kazi baharini. Mfano wa jibu umeandikwa na SomaSmart; tungo nyingine yenye sifa hizi inakubalika."
+  },
+  "page-items-source-71c6beef4bf87403-bea37d802fa01b98": {
+    "type": "short",
+    "answerKey": "Kiwakilishi cha sifa. Mfano: Shujaa amepewa zawadi, kwa maana ya mtu shujaa amepewa zawadi.",
+    "feedbackExplanation": "Neno shujaa linaweza kusimama badala ya nomino iliyodondoshwa na kubeba sifa ya mhusika. Katika muktadha huu linafanya kazi ya kiwakilishi cha sifa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: katika zoezi hili, chukulia kuwa nomino mtu imedondoshwa kabla ya shujaa. Ainisha kazi ya shujaa kwa muktadha huo. Bila muktadha huu, shujaa pia linaweza kuainishwa kama nomino."
+  },
+  "page-items-source-9e921fa674070fcc-8f6a637d422a3b9b": {
+    "type": "short",
+    "answerKey": "mtoto — N; alianza — T; kidogokidogo — E; Lo! — H; Mama — N; wale — W.",
+    "feedbackExplanation": "Mtoto na Mama hutaja wahusika; alianza hutaja tendo; kidogokidogo hueleza namna; Lo! huonesha hisia; wale husimama badala ya watu waliotajwa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mistari ya maneno lengwa haionekani. Kwa zoezi hili, ainisha mtoto, alianza, kidogokidogo, Lo!, Mama na wale katika kifungu. Katika kifungu wale husimama badala ya kundi la watu."
+  },
+  "page-items-source-9e921fa674070fcc-30ad636ade9bbcd7": {
+    "type": "short",
+    "answerKey": "Kitunguu.",
+    "feedbackExplanation": "Kitunguu kinapokatwa kinaweza kusababisha machozi kwa mpishi, huku kukitumia katika chakula kukileta ladha inayofurahisha. Hilo ndilo fumbo la kulia kwake na kicheko kwetu.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: jibu kitendawili kwa kuandika jina la kitu. Kitunguu, jibu la kawaida, hakipo katika chaguo zilizochapishwa."
+  },
+  "page-items-source-c5b3184f094b12bf-50972455ecbff30c": {
+    "type": "short",
+    "answerKey": "Alikimbia upesi sana. Muundo ni T + E + E.",
+    "feedbackExplanation": "Alikimbia ni kitenzi; upesi hueleza namna ya kukimbia na sana huongeza kiwango cha upesi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: ongeza neno sana baada ya Alikimbia upesi ili sentensi itimize muundo T + E + E. Neno hili limeongezwa na SomaSmart kwa sababu chaguo la awali halina kielezi cha pili."
+  },
+  "page-items-source-d23fc1f5437647e1-f625734a81e2001e": {
+    "type": "short",
+    "answerKey": "Kivumishi kimilikishi (V).",
+    "feedbackExplanation": "Wake hufafanua nomino ubaya kwa kuonesha umilikaji au mhusika wake.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa hauonekani. Kwa zoezi hili, ainisha wake katika sentensi iliyochapishwa."
+  },
+  "page-items-source-d23fc1f5437647e1-dd2e22f12e599aa2": {
+    "type": "short",
+    "answerKey": "Kihisishi (H).",
+    "feedbackExplanation": "Kirai hiki huonesha mshangao au kusisitiza hisia ya msemaji.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa hauonekani. Kwa zoezi hili, ainisha Ama kweli! katika sentensi iliyochapishwa."
+  },
+  "page-items-source-d23fc1f5437647e1-ce34226c09046eec": {
+    "type": "short",
+    "answerKey": "Kiwakilishi kirejeshi (W).",
+    "feedbackExplanation": "Ambao husimama badala ya watu wanaorejelewa kuwa wameajiriwa.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa hauonekani. Kwa zoezi hili, ainisha Ambao katika sentensi iliyochapishwa."
+  },
+  "page-items-source-d23fc1f5437647e1-80ea29e0c5183f2d": {
+    "type": "short",
+    "answerKey": "Kivumishi kimilikishi (V).",
+    "feedbackExplanation": "Yetu huonesha umilikaji wa shule katika kirai shule yetu.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa hauonekani. Kwa zoezi hili, ainisha yetu katika sentensi iliyochapishwa."
+  },
+  "page-items-source-d23fc1f5437647e1-5f8ba6f4ef8bb4f7": {
+    "type": "short",
+    "answerKey": "Kiwakilishi kimilikishi (W).",
+    "feedbackExplanation": "Wetu kimesimama peke yake badala ya nomino kama ng'ombe wetu katika muktadha wa zizini.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari wa neno lengwa hauonekani. Kwa zoezi hili, ainisha Wetu katika sentensi iliyochapishwa."
+  },
+  "page-items-source-d23fc1f5437647e1-8f6a637d422a3b9b": {
+    "type": "short",
+    "answerKey": "Mfano wa matano: asili ya neno; matamshi ya neno; aina ya neno; maana ya neno; matumizi ya neno. Mpangilio wa maneno kialfabeti pia ni jibu sahihi.",
+    "feedbackExplanation": "Kamusi inaweza kuonesha asili, matamshi, aina, maana na matumizi. Mpangilio wa kialfabeti pia ni sifa halali ya kamusi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: chagua matano yoyote sahihi kutoka orodha. Hakuna seti moja pekee inayolazimika. Kubali pia viambishi iwapo mwanafunzi anaeleza taarifa za kimofolojia zinazotolewa na kamusi husika."
+  },
+  "page-items-source-d23fc1f5437647e1-498eabc74a83b135": {
+    "type": "short",
+    "answerKey": "Kutoka juu kwenda chini: anwani ya mwandishi; tarehe; anwani ya mpokeaji; salamu; kichwa cha barua; mwili wa barua; hitimisho; sahihi; jina kamili na cheo panapohusika.",
+    "feedbackExplanation": "Barua rasmi hutambulisha mwandishi na mpokeaji, hueleza lengo lake kwa kichwa na mwili, na huhitimishwa kwa utambulisho wa mwandishi.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: kielelezo cha nafasi hakipo katika nakala. Kwa zoezi hili, orodhesha sehemu kuu za barua rasmi kwa mpangilio unaofaa. Tofauti ndogo za mtindo zinazokubalika ziruhusiwe."
+  },
+  "page-items-source-d23fc1f5437647e1-8cd6185d1e2d1cd4": {
+    "type": "short",
+    "answerKey": "Mfano wa mgawanyo wa fasihi simulizi: hadithi — ngano, visasili, tarihi; semi — methali, nahau, vitendawili; ushairi — nyimbo na tenzi; maigizo — ngonjera au vichekesho vinavyoigizwa.",
+    "feedbackExplanation": "Tanzu hugawanywa kwa namna ya uwasilishaji na sifa za kazi. Vipera vilinganishwe na utanzu wake badala ya kuingizwa kwenye nafasi za mchoro usioonekana.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mchoro wa chanzo haupo. Kwa zoezi hili, andika tanzu nne za fasihi simulizi na utoe vipera viwili kwa kila moja. Kubali mgawanyo mwingine wa kielimu wenye maelezo yanayolingana."
+  },
+  "page-items-source-d6842066e1b26513-68471f5f4dea098e": {
+    "type": "short",
+    "answerKey": "KADI YA MWALIKO\nKamati ya Mahafali ya Shule ya Sekondari Amani inamwalika Bi. Neema Juma katika mahafali yatakayofanyika tarehe 15 Juni 2026, saa nne asubuhi, ukumbini shuleni. Tafadhali thibitisha ushiriki kwa katibu kabla ya 10 Juni 2026. Karibu tusherehekee mafanikio ya wanafunzi pamoja.",
+    "feedbackExplanation": "Kadi ina mwalikaji, mwalikwa, tukio, tarehe, saa, mahali na ombi la kuthibitisha. Maneno mengine yenye taarifa hizo zote yanakubalika.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: barua rejea haipo. Kwa zoezi la ziada, tengeneza kadi ya kumwalika Bi. Neema Juma kwenye mahafali ya Shule ya Sekondari Amani tarehe 15 Juni 2026 saa nne asubuhi ukumbini shuleni; mwalikaji ni Kamati ya Mahafali, na uthibitisho uwasilishwe kwa katibu kabla ya 10 Juni. Hizi ni taarifa za mfano zilizotolewa na SomaSmart."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-744dfc652343d4ae": {
+    "type": "short",
+    "answerKey": "Kielezi (E).",
+    "feedbackExplanation": "Sana huongeza kiwango cha uzuri wa upangaji au namna inayofafanuliwa katika tungo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, ainisha neno sana katika sentensi iliyochapishwa."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-f6635277d711c092": {
+    "type": "short",
+    "answerKey": "Kivumishi kimilikishi (V).",
+    "feedbackExplanation": "Zake hufafanua nomino kuta kwa kuonesha kinachomiliki kuta hizo.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, ainisha neno zake katika sentensi iliyochapishwa."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-bf7f65772ec58ceb": {
+    "type": "short",
+    "answerKey": "Kihisishi (H).",
+    "feedbackExplanation": "Ah! huonesha hisia kuhusu tukio la kuumia.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, ainisha neno Ah! katika sentensi iliyochapishwa."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-5e5a2f9e2eb057c2": {
+    "type": "short",
+    "answerKey": "Kitenzi (T).",
+    "feedbackExplanation": "Wamefika hueleza tendo la kufika lililokamilika.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, ainisha neno wamefika katika sentensi iliyochapishwa."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-24d30e96f3e363b3": {
+    "type": "short",
+    "answerKey": "Kiunganishi (U).",
+    "feedbackExplanation": "Ingawa huunganisha vishazi kwa kuonesha hali inayokinzana na matarajio.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mstari hauonekani. Kwa zoezi hili, ainisha neno ingawa katika sentensi iliyochapishwa."
+  },
+  "page-items-source-fcc1f2e2f412ba0e-924f611ac8a1866b": {
+    "type": "short",
+    "answerKey": "Sanaa za maonesho: maigizo na ngoma; sanaa za lugha: ushairi na masimulizi; sanaa za kuona: uchoraji, uchongaji na usanifu.",
+    "feedbackExplanation": "Mgawanyo huu hutumia njia kuu ya kusanifu na kuwasilisha kazi. Kazi inaweza kuunganisha zaidi ya njia moja, kwa mfano maigizo yenye mashairi na ngoma.",
+    "markingGuide": "Toa alama kamili kwa jibu lenye maana hii. Kubali maneno mengine sahihi yanayoeleza hoja hiyo; toa nusu ya alama kwa jibu lenye sehemu muhimu tu.",
+    "practiceClarification": "Ufafanuzi wa SomaSmart: mchoro haupo katika nakala. Kwa zoezi la ziada, gawa mifano ya sanaa katika sanaa za maonesho, sanaa za lugha na sanaa za kuona, kisha toa angalau mfano mmoja wa kila kundi. Mgawanyo huu ni wa mazoezi ya SomaSmart."
+  }
+}

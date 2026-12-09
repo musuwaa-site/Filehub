@@ -1,0 +1,3674 @@
+{
+  "source-6a69809a412db331": {
+    "sourceSha256": "6a69809a412db3319a78f400051b37792b164a168bd73a113cceda69a4b7732e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 6
+      },
+      {
+        "label": "4",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "5",
+        "firstPage": 7,
+        "lastPage": 9
+      },
+      {
+        "label": "6",
+        "firstPage": 9,
+        "lastPage": 11
+      },
+      {
+        "label": "7",
+        "firstPage": 11,
+        "lastPage": 14
+      },
+      {
+        "label": "8",
+        "firstPage": 14,
+        "lastPage": 17
+      },
+      {
+        "label": "9",
+        "firstPage": 17,
+        "lastPage": 20
+      }
+    ]
+  },
+  "source-a334bdc2a86ba166": {
+    "sourceSha256": "a334bdc2a86ba166adbbae57a40bc1478a7c9dac11f26b907f20f84da7a8b0b2",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-a956fd65662a1f92": {
+    "sourceSha256": "a956fd65662a1f92247699036d31329c7080546e25dbe6c0988fbc97bf8d39cb",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-eec1d0787d689fcf": {
+    "sourceSha256": "eec1d0787d689fcfc04a2132ad034ae26b7d7b96c6e1e72c0246c43ca80f0cee",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "9",
+        "firstPage": 10,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-0d43d9ce96e02fdb": {
+    "sourceSha256": "0d43d9ce96e02fdb3e53e269475fd8560fdbbfb985f9ec213bb4dd800ef3ae7d",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 7
+      }
+    ]
+  },
+  "source-44f8608a340bb962": {
+    "sourceSha256": "44f8608a340bb962072faaab0c6e2565d236af756a395e7e75f0d1e19fedea24",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-4d11c09ae81c2634": {
+    "sourceSha256": "4d11c09ae81c26348d90956e29dd42767b415af5b8b626742b0bbc212dd502c4",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 1,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "3",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "4",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "5",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "6",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "7",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "8",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "9",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "10",
+        "firstPage": 3,
+        "lastPage": 3
+      }
+    ]
+  },
+  "source-546ec245ba6d02e6": {
+    "sourceSha256": "546ec245ba6d02e6c9b86673318971dc0c8081afce0213e683ee68e00ebbd73a",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "9",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-65136a74a1bc75d1": {
+    "sourceSha256": "65136a74a1bc75d1a98692f608e89a41a161c278fbba64d1127bf89eebbe9ce8",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "9",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-889faaee681eeb5f": {
+    "sourceSha256": "889faaee681eeb5fe621a8becb1303ded14d03b5e1644d87a3a999a281ca9b3b",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "3",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "5",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "6",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "7",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "8",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "9",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "10",
+        "firstPage": 4,
+        "lastPage": 4
+      }
+    ]
+  },
+  "source-8da8b6f5f86b75cf": {
+    "sourceSha256": "8da8b6f5f86b75cfa62c491fc431040a163a554719c0c86b06eab8732c12bce6",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 1,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "5",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "6",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "7",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "8",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "9",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "10",
+        "firstPage": 4,
+        "lastPage": 4
+      }
+    ]
+  },
+  "source-8efb486855404b8e": {
+    "sourceSha256": "8efb486855404b8e95ba7ea2bcb6a8c6f3e2f89c515b083786585ad208876105",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 1,
+        "lastPage": 1
+      },
+      {
+        "label": "2",
+        "firstPage": 1,
+        "lastPage": 1
+      },
+      {
+        "label": "3",
+        "firstPage": 1,
+        "lastPage": 1
+      },
+      {
+        "label": "4",
+        "firstPage": 1,
+        "lastPage": 2
+      },
+      {
+        "label": "5",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "6",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "7",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "8",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "9",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "10",
+        "firstPage": 2,
+        "lastPage": 2
+      }
+    ]
+  },
+  "source-921c2b37e04f9529": {
+    "sourceSha256": "921c2b37e04f95295898a16953ddef78ad941f21536bb962f8c34b164f9e08a5",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 1,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "5",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 4
+      }
+    ]
+  },
+  "source-c8b2f4cbdb53027b": {
+    "sourceSha256": "c8b2f4cbdb53027b7b10e418791d20e7a71f7d64097041c629123a8930c9bb9f",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1 (multiple choice)",
+        "firstPage": 1,
+        "lastPage": 3
+      },
+      {
+        "label": "1 (matching)",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "Unnumbered after 4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      }
+    ]
+  },
+  "source-c977ab3988ff9577": {
+    "sourceSha256": "c977ab3988ff95776589913e0a541fccec7b199dc7592ec4155bdbe654d63be7",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "5",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "6",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "8",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "9",
+        "firstPage": 4,
+        "lastPage": 5
+      }
+    ]
+  },
+  "source-d57b149cf9465339": {
+    "sourceSha256": "d57b149cf9465339deb75f5a836e320d6024095be1e41f97db8b3a45454713d3",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 1,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "3",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "4",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "5",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "6",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "7",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "8",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "9",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "10",
+        "firstPage": 4,
+        "lastPage": 5
+      }
+    ]
+  },
+  "source-3cb4fd78472135b9": {
+    "sourceSha256": "3cb4fd78472135b97d2b9937ff033442d9c0ddc7fddce2dee868be3d321b8b21",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-44cc9ec8f639a8a7": {
+    "sourceSha256": "44cc9ec8f639a8a7b433af1d7ad3b2f9dd1f0b9e1dc8117dac9005225ea370cd",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-4831676f0d03963e": {
+    "sourceSha256": "4831676f0d03963e529c951449937aa3ce4661705362afcbe45f8621b9b8f3be",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 2
+      },
+      {
+        "label": "2",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "9",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 7
+      }
+    ]
+  },
+  "source-51f00554e2a9cb41": {
+    "sourceSha256": "51f00554e2a9cb41336d4accf5c8eb1ecb2c301b457c1a4dc6a0af8149f6778b",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "Unnumbered between 4 and 6",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "11",
+        "firstPage": 9,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-6bdac1b165c6b6df": {
+    "sourceSha256": "6bdac1b165c6b6df49b19af7ed3d0f06417d0cd8720acd031f022f53c440a437",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-7a52a8429f24dd9e": {
+    "sourceSha256": "7a52a8429f24dd9e0644529ad6621f6e2ec3ea49a9c1b0445f8ad5afe39eea27",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 10
+      }
+    ]
+  },
+  "source-8d8741b25bb7c68f": {
+    "sourceSha256": "8d8741b25bb7c68f12255a9c8130506ce7ce394df2aaf87ebe40fb6b42604022",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "3",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-904fb0abe67e22db": {
+    "sourceSha256": "904fb0abe67e22db598855a99ff08a1fa56a732889b6e90f132508b5186d35d5",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "10",
+        "firstPage": 5,
+        "lastPage": 5
+      }
+    ]
+  },
+  "source-be5bcf634dc9a761": {
+    "sourceSha256": "be5bcf634dc9a761aedf091d7c429034ad52908e38e79bdf4ef794b8be230d5e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-c53d5ab5436e540b": {
+    "sourceSha256": "c53d5ab5436e540b6611083def6b3ada32babe99e4eb5f9e6ae3f3cd4c08ce00",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-dc990931c03b742e": {
+    "sourceSha256": "dc990931c03b742ef371e7f18fd54f2b249b2d41d7709024b28db5dde400d86e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-eaa943cde43dff36": {
+    "sourceSha256": "eaa943cde43dff365d2c11f53430ed29b84a857b3de972424e0d20994cb54f84",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "7",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "9",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-f041cceff6adf8e7": {
+    "sourceSha256": "f041cceff6adf8e74a9331426981f3de7219d59b33aac0af40ad070ccf49bf26",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "8",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "9",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "10",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-4b27f407b00db3a3": {
+    "sourceSha256": "4b27f407b00db3a3e0f5eb3778ed0284fe238167298b4895ecb9f8d4ae6c8c12",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 13
+      }
+    ]
+  },
+  "source-01f1e170e2d9bce7": {
+    "sourceSha256": "01f1e170e2d9bce77b39f488836b2c8fd9baf851107a5ca50dbb56f57a595b9c",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 13
+      }
+    ]
+  },
+  "source-2822d80d7883fb53": {
+    "sourceSha256": "2822d80d7883fb53046d56c8b344a32d18f556b745f72b949884cbb248df9754",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-e7880386a9723de1": {
+    "sourceSha256": "e7880386a9723de18449f8afed5a2c76048c63888dc61807e31e6a5c263bca6a",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-008cd0defec60484": {
+    "sourceSha256": "008cd0defec60484ea6f8d7d2d694fd47a4726cfca71df86ca69c90aa4dae27c",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "9",
+        "firstPage": 10,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 16
+      }
+    ]
+  },
+  "source-a1578619daa013b2": {
+    "sourceSha256": "a1578619daa013b214ba66df565e6a9943b99f0276b4f6872053cf2aa8322fbb",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-73feef9d42e2f50d": {
+    "sourceSha256": "73feef9d42e2f50d05deb9858decd45ae3317cce7d2c56dd853034542357d24e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-3e3434753d432bd9": {
+    "sourceSha256": "3e3434753d432bd9cc301ce39bedad3b1363163ce46c832bcf900a246326c0e1",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-7b055f03fdc6206c": {
+    "sourceSha256": "7b055f03fdc6206c95d577bcb809d127ab8de4d55b464cc1d8e0807e2bbe2941",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 5
+      },
+      {
+        "label": "3",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "4",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "5",
+        "firstPage": 7,
+        "lastPage": 9
+      },
+      {
+        "label": "6",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "7",
+        "firstPage": 10,
+        "lastPage": 12
+      },
+      {
+        "label": "8",
+        "firstPage": 12,
+        "lastPage": 14
+      },
+      {
+        "label": "9",
+        "firstPage": 14,
+        "lastPage": 15
+      },
+      {
+        "label": "10",
+        "firstPage": 15,
+        "lastPage": 16
+      }
+    ]
+  },
+  "source-7f1e2fc4f2c1d2a3": {
+    "sourceSha256": "7f1e2fc4f2c1d2a39ce34b996f63229db130945173ef5cfe908de67f0b23a0c3",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "11",
+        "firstPage": 7,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-4c5b7a088ed7d904": {
+    "sourceSha256": "4c5b7a088ed7d904dcc1973fa59be9d31fbee40e85e9b882bff5a42cf4315f1a",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "9",
+        "firstPage": 10,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 15
+      }
+    ]
+  },
+  "source-4cf58c6d4a8ea888": {
+    "sourceSha256": "4cf58c6d4a8ea888a905c7d00766662d093c2514ef2e720f2ed0e559b6813c6a",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 10
+      }
+    ]
+  },
+  "source-84fa6f94c9d0fb7b": {
+    "sourceSha256": "84fa6f94c9d0fb7b40d65d25065c708aa9d2ed01417d83114f7e41292e217e6e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-f49fd880dad4f4a3": {
+    "sourceSha256": "f49fd880dad4f4a3494625a5d944bbbef9f95a3379b8f15edf9906f51fe053ae",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 7
+      },
+      {
+        "label": "5",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "6",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "7",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "8",
+        "firstPage": 10,
+        "lastPage": 12
+      },
+      {
+        "label": "9",
+        "firstPage": 12,
+        "lastPage": 13
+      },
+      {
+        "label": "10",
+        "firstPage": 13,
+        "lastPage": 15
+      }
+    ]
+  },
+  "source-5f321d2a9ee47f45": {
+    "sourceSha256": "5f321d2a9ee47f454847c85c0b2b5e32a62d65397a7e73f5fba3e12f162d0370",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 11
+      },
+      {
+        "label": "9",
+        "firstPage": 11,
+        "lastPage": 12
+      },
+      {
+        "label": "10",
+        "firstPage": 12,
+        "lastPage": 16
+      }
+    ]
+  },
+  "source-97c06424e5823ff4": {
+    "sourceSha256": "97c06424e5823ff47d3959d97d333d10b930ca86abf557cc1f1533dd03086d50",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-676fe04c2ca5d18d": {
+    "sourceSha256": "676fe04c2ca5d18d0777ab7da0c526c806e8240c5f9f44bb5c85be14081b7b88",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-0cb716c0571976ac": {
+    "sourceSha256": "0cb716c0571976ac3f994ba936db67ad968e43f47cca69873f363b02109ce721",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-aa037aaf5c525213": {
+    "sourceSha256": "aa037aaf5c5252134bca15f062b9e376a0b6fe6b1a8e1023686aa0426d4a0a0c",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 11
+      },
+      {
+        "label": "9",
+        "firstPage": 11,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 14
+      }
+    ]
+  },
+  "source-b8b10eddefc04a13": {
+    "sourceSha256": "b8b10eddefc04a13ae72801d1c3a487356a90c24229be384e316ca666743434c",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-fcbbbd6f9fd616ba": {
+    "sourceSha256": "fcbbbd6f9fd616bade3ce1729a106aef632e6712aff506f6ae91e9d606685871",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "4",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "5",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "6",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "7",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "9",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "11",
+        "firstPage": 7,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-4a793b07dd77488e": {
+    "sourceSha256": "4a793b07dd77488e9ec8ed5b881f904d99cd47cfd22ad1a07e3611b7c5fb3818",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 10
+      }
+    ]
+  },
+  "source-d9a78ded8d892ef5": {
+    "sourceSha256": "d9a78ded8d892ef5ac7ef775fe668c215a39acbc578757b4b92253d2b1fb487c",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "8",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-4ee1d4416aa0de42": {
+    "sourceSha256": "4ee1d4416aa0de42e3b5e108f5fce61c48fb8eba0e6c66e604f03dc00ef34de1",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 3
+      },
+      {
+        "label": "3",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "10",
+        "firstPage": 7,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-13317c795549c9bb": {
+    "sourceSha256": "13317c795549c9bb1c7fd0f0e0f5099eabcf5bac4c383cf9cd5d4f7872e48460",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 6
+      },
+      {
+        "label": "4",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-abba530e1820fa75": {
+    "sourceSha256": "abba530e1820fa752bef028faadd7b980a0ad4347ea9b9e69fad74e032fde4e6",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 6
+      },
+      {
+        "label": "4",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "5",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 11
+      }
+    ]
+  },
+  "source-06306010d99b6063": {
+    "sourceSha256": "06306010d99b606338a6bb1abd2e39df14a3a07d1de60a9b6a4f6c10107df1a1",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-fde5c735289120f4": {
+    "sourceSha256": "fde5c735289120f48e2a879f0e08348bf4d01115a97f3977161fa3570ab41808",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "10",
+        "firstPage": 10,
+        "lastPage": 10
+      }
+    ]
+  },
+  "source-9a545880d8280277": {
+    "sourceSha256": "9a545880d82802771ed38a692d7301ac2825856f5ab9ff56e499e66787cac00f",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-fcc1f2e2f412ba0e": {
+    "sourceSha256": "fcc1f2e2f412ba0eb3774bce6463f0b40f3c9efc3715a8b686483eff75e3358d",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-03da68ba284ee25f": {
+    "sourceSha256": "03da68ba284ee25fe2da0a7222f19a295091757f9d2335097cd21453f228ff35",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 3
+      },
+      {
+        "label": "2",
+        "firstPage": 3,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      }
+    ]
+  },
+  "source-817d378b48f73ba6": {
+    "sourceSha256": "817d378b48f73ba6af0effa37397f9f7d54eb0ffe138e0c86d5618d5197c61c3",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 8
+      },
+      {
+        "label": "6",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "7",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "8",
+        "firstPage": 10,
+        "lastPage": 11
+      },
+      {
+        "label": "9",
+        "firstPage": 11,
+        "lastPage": 12
+      },
+      {
+        "label": "10",
+        "firstPage": 12,
+        "lastPage": 14
+      }
+    ]
+  },
+  "source-a05f50934150b37a": {
+    "sourceSha256": "a05f50934150b37ab7914f8aac5c9a52b82a2b0a14f129929e653fe09c0a72be",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "8",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "9",
+        "firstPage": 9,
+        "lastPage": 11
+      },
+      {
+        "label": "10",
+        "firstPage": 11,
+        "lastPage": 14
+      }
+    ]
+  },
+  "source-470e88f8383bd46d": {
+    "sourceSha256": "470e88f8383bd46dfb171baf8aef46a0b71ef42f4fed8ab55f14d11beed09198",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 10
+      },
+      {
+        "label": "8",
+        "firstPage": 10,
+        "lastPage": 11
+      },
+      {
+        "label": "9",
+        "firstPage": 11,
+        "lastPage": 12
+      },
+      {
+        "label": "10",
+        "firstPage": 12,
+        "lastPage": 13
+      }
+    ]
+  },
+  "source-17f8c44c1462848b": {
+    "sourceSha256": "17f8c44c1462848bdbe0b79de478a2e9bd3270be0b8c4da7678486980fbd0f5e",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 5
+      },
+      {
+        "label": "2",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "3",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "6",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "7",
+        "firstPage": 8,
+        "lastPage": 9
+      },
+      {
+        "label": "8",
+        "firstPage": 9,
+        "lastPage": 10
+      },
+      {
+        "label": "9",
+        "firstPage": 10,
+        "lastPage": 12
+      },
+      {
+        "label": "10",
+        "firstPage": 12,
+        "lastPage": 12
+      }
+    ]
+  },
+  "source-90d766f3e7dcb2a4": {
+    "sourceSha256": "90d766f3e7dcb2a488330eedbc1fd859e1fc82962c534bb12ecd199a8682d016",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 4
+      },
+      {
+        "label": "2",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "3",
+        "firstPage": 4,
+        "lastPage": 4
+      },
+      {
+        "label": "4",
+        "firstPage": 4,
+        "lastPage": 5
+      },
+      {
+        "label": "5",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "6",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "7",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "9",
+        "firstPage": 7,
+        "lastPage": 9
+      },
+      {
+        "label": "10",
+        "firstPage": 9,
+        "lastPage": 9
+      }
+    ]
+  },
+  "source-4128880adbbc7af0": {
+    "sourceSha256": "4128880adbbc7af00748cef6a4a5f1e33850194ed537993ed21abe5652bb5d97",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 5
+      },
+      {
+        "label": "2",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "3",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "4",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 8
+      }
+    ]
+  },
+  "source-8083df0fd6599a7f": {
+    "sourceSha256": "8083df0fd6599a7f87050c7b7d2c97dc7106aa78bb94db54679056b1c4dc864f",
+    "mode": "source-page-self-check",
+    "groups": [
+      {
+        "label": "1",
+        "firstPage": 2,
+        "lastPage": 5
+      },
+      {
+        "label": "2",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "3",
+        "firstPage": 5,
+        "lastPage": 5
+      },
+      {
+        "label": "4",
+        "firstPage": 5,
+        "lastPage": 6
+      },
+      {
+        "label": "5",
+        "firstPage": 6,
+        "lastPage": 6
+      },
+      {
+        "label": "6",
+        "firstPage": 6,
+        "lastPage": 7
+      },
+      {
+        "label": "7",
+        "firstPage": 7,
+        "lastPage": 7
+      },
+      {
+        "label": "8",
+        "firstPage": 7,
+        "lastPage": 8
+      },
+      {
+        "label": "9",
+        "firstPage": 8,
+        "lastPage": 8
+      },
+      {
+        "label": "10",
+        "firstPage": 8,
+        "lastPage": 8
+      }
+    ]
+  }
+}

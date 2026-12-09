@@ -1,0 +1,226 @@
+{
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-a-i": {
+    "type": "short",
+    "answerKey": "Venus",
+    "feedbackExplanation": "Venus is the second planet from the Sun. Count the successive planetary orbits shown in the original diagram.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Identify the labelled planet using its order from the Sun in the original diagram."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-a-ii": {
+    "type": "short",
+    "answerKey": "Mars",
+    "feedbackExplanation": "Mars is the fourth planet from the Sun. Count the successive planetary orbits shown in the original diagram.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Identify the labelled planet using its order from the Sun in the original diagram."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-a-iii": {
+    "type": "short",
+    "answerKey": "Jupiter",
+    "feedbackExplanation": "Jupiter is the fifth planet from the Sun. Count the successive planetary orbits shown in the original diagram.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Identify the labelled planet using its order from the Sun in the original diagram."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-a-iv": {
+    "type": "short",
+    "answerKey": "Saturn",
+    "feedbackExplanation": "Saturn is the sixth planet from the Sun. Count the successive planetary orbits shown in the original diagram.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Identify the labelled planet using its order from the Sun in the original diagram."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-a-v": {
+    "type": "short",
+    "answerKey": "Neptune",
+    "feedbackExplanation": "Neptune is the eighth planet from the Sun. Count the successive planetary orbits shown in the original diagram.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Identify the labelled planet using its order from the Sun in the original diagram."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-b": {
+    "type": "short",
+    "answerKey": "Venus.",
+    "feedbackExplanation": "Venus has the highest mean surface temperature. Its thick carbon-dioxide atmosphere traps outgoing heat through a strong greenhouse effect. Mercury receives more sunlight but lacks a substantial heat-trapping atmosphere.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "For this response, interpret hottest as highest mean surface temperature."
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-c": {
+    "type": "short",
+    "answerKey": "Uranus.",
+    "feedbackExplanation": "Uranus has the lowest measured atmospheric minimum temperature among the planets. Neptune is the farthest major planet from the Sun, which is a different distinction.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "SomaSmart clarifies the ambiguous word coldest here as the lowest measured atmospheric minimum temperature. Which planet holds that distinction?"
+  },
+  "practice-necta-ftna-2025-geography-a9ccc340e86c5170-q7-d": {
+    "type": "short",
+    "answerKey": "An orbit.",
+    "feedbackExplanation": "An orbit is the path followed by a planet under gravity as it moves around the Sun. Planetary orbits are approximately elliptical.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Name the elliptical path followed by a planet around the Sun."
+  },
+  "page-items-source-1360b80b22e7d808-2eb620c81d3344e4": {
+    "type": "short",
+    "answerKey": "16.4°C.",
+    "feedbackExplanation": "The rise is 1400 − 800 = 600 m. Using a decrease of 0.6°C per 100 m gives a fall of 3.6°C. Therefore 20 − 3.6 = 16.4°C. None of the printed options matches this result.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Use the printed 20°C at 800 m and a school lapse rate of 0.6°C per 100 m. Calculate the temperature at 1400 m and enter the numerical answer instead of choosing an incorrect printed option."
+  },
+  "page-items-source-14b1f7f4a19f35e3-9ad30b91f13abaa3": {
+    "type": "short",
+    "answerKey": "10:00 p.m.",
+    "feedbackExplanation": "From 55°W to 35°E the longitude difference is 90°. At four minutes per degree this is six hours. Add six hours to 4:00 p.m. to obtain 10:00 p.m.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "SomaSmart correction for practice: calculate local time, replacing the printed word temperature. Assume the starting time at 55°W is 4:00 p.m. and the destination is 35°E."
+  },
+  "page-items-source-2259b4b37a9c7e71-f4f48edc3c6953bd": {
+    "type": "short",
+    "answerKey": "Advance the calendar date by one day. For example, Monday becomes Tuesday.",
+    "feedbackExplanation": "On crossing the International Date Line westward, add one day to the calendar date. Describing the actual date change avoids the ambiguous words gain and lose.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "State the calendar-date change when crossing the International Date Line westward. Use add or subtract one day."
+  },
+  "page-items-source-2259b4b37a9c7e71-1ce7eea2a6d20bee": {
+    "type": "short",
+    "answerKey": "3 km.",
+    "feedbackExplanation": "At 1:50,000, 1 cm represents 50,000 cm = 0.5 km. A measured route of 6 cm therefore represents 6 × 0.5 = 3 km.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The original route references and scales conflict. For this separate SomaSmart measurement exercise, use a verified scale of 1:50,000 and a railway length measured as 6 cm. Find its ground length. These supplied values are practice data."
+  },
+  "page-items-source-2259b4b37a9c7e71-b0c698cc0769da25": {
+    "type": "short",
+    "answerKey": "3.5 km².",
+    "feedbackExplanation": "Multiply the number of equivalent full squares by the ground area of a square: 3.5 × 1 km² = 3.5 km². Partial squares are combined before converting to ground area.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The source scales conflict. For this SomaSmart area exercise, take the swamp coverage as 3.5 equivalent grid squares and each square as 1 km². Calculate the area using these supplied practice measurements."
+  },
+  "page-items-source-430c06188c40852c-23a1b3144522c078": {
+    "type": "short",
+    "answerKey": "9:42:24 a.m., or approximately 9:42 a.m.",
+    "feedbackExplanation": "The difference between 43°W and 43.9°E is 86.9°. Multiply by four minutes to obtain 347.6 minutes = 5 h 47 min 36 s. Rio lies west, so subtract from 3:30 p.m.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Use the printed longitudes 43°W and 43.9°E literally. Calculate the local time at the western location and enter the answer directly, since none of the printed alternatives is exact."
+  },
+  "page-items-source-84fa6f94c9d0fb7b-20e12ecc699f2719": {
+    "type": "short",
+    "answerKey": "Statement scale, also called verbal scale.",
+    "feedbackExplanation": "A scale written as a sentence, such as one centimetre represents one kilometre, is a statement scale. A linear scale is a drawn bar; a representative fraction is a ratio.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The correct scale name is absent from the printed alternatives. Write the name of a scale expressed in words such as one centimetre represents one kilometre."
+  },
+  "page-items-source-84fa6f94c9d0fb7b-5c63ecb0845f8025": {
+    "type": "mcq",
+    "answerKey": "D",
+    "feedbackExplanation": "Atmospheric pressure on the outside of the covering helps support it when the pressure inside is lower. The relevant effect is a pressure difference across the covering.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "SomaSmart corrects the location word in this practice prompt: identify the pressure exerted by air outside the inverted jar on its paper covering. Use the printed alternatives.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "page-items-source-84fa6f94c9d0fb7b-35b5d17e33320920": {
+    "type": "mcq",
+    "answerKey": "C",
+    "feedbackExplanation": "Asteroids are small rocky bodies orbiting the Sun, many concentrated in the belt between Mars and Jupiter. The original broad description also fits rocky planets; the added size and location clues identify asteroids.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "For this corrected matching description, identify small rocky bodies orbiting the Sun, many in a belt between Mars and Jupiter. Choose the printed List B letter.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  "page-items-source-a6168ddd172148ce-c82ffdbf44a71776": {
+    "type": "short",
+    "answerKey": "Prevailing winds.",
+    "feedbackExplanation": "Friction between moving air and the sea surface drives most surface ocean currents. Density differences drive much deep circulation, while Earth’s rotation deflects moving water.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "SomaSmart narrows the question to surface ocean currents. State their main driving agent directly because none of the printed choices gives prevailing winds."
+  },
+  "page-items-source-aa037aaf5c525213-eab1c0400cc66c12": {
+    "type": "short",
+    "answerKey": "25°C.",
+    "feedbackExplanation": "Add the twelve supplied monthly means to obtain 300°C, then divide by 12. A single daily observation cannot establish an annual mean.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The original gives only one daily reading. For this supplementary SomaSmart calculation, use monthly mean temperatures of 24, 25, 26, 27, 28, 27, 26, 25, 24, 23, 22 and 23°C. Calculate their annual mean. These are supplied practice data, not recovered station records."
+  },
+  "page-items-source-be5bcf634dc9a761-50972455ecbff30c": {
+    "type": "short",
+    "answerKey": "It applies knowledge of soils, climate, water, relief and land use to crop growing and livestock keeping.",
+    "feedbackExplanation": "Geographical conditions influence which crops and animals can be raised, how land is managed and how farming products reach markets. The printed boundary-and-territory description belongs to political geography.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The matching list lacks a suitable agriculture entry. Instead, briefly explain the relationship between geography and agriculture."
+  },
+  "page-items-source-d476660506f85f6a-4fa3bb3b79147d1f": {
+    "type": "short",
+    "answerKey": "Subtract one calendar day. For example, Tuesday becomes Monday.",
+    "feedbackExplanation": "Travelling eastward across the International Date Line sets the calendar date back by one day. In this travel example Siberia is on the Asian side and Alaska on the American side.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "SomaSmart clarifies the travel direction: a traveller crosses eastward over the International Date Line from Siberia to Alaska. State the calendar-date change using add or subtract one day."
+  },
+  "page-items-source-d476660506f85f6a-20e12ecc699f2719": {
+    "type": "short",
+    "answerKey": "12:40 p.m.",
+    "feedbackExplanation": "The eastern location is 10° farther east. Multiply 10 by four minutes to get 40 minutes, then add to noon.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Use the printed noon at Kigali 35°E and calculate local time at Morogoro 45°E. Enter the calculated time directly because the printed alternatives omit it."
+  },
+  "page-items-source-d87cb371f43187a2-23a1b3144522c078": {
+    "type": "mcq",
+    "answerKey": "C",
+    "feedbackExplanation": "Neptune had eight known moons in the historical inventory established after the Voyager 2 encounter. Later discoveries increased the count, so eight should not be presented as Neptune’s current total.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "For this historical school-text exercise only, which listed planet had eight known moons in the older post-Voyager-2 inventory? Use the printed alternatives, rather than treating eight as a current moon count.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "page-items-source-d87cb371f43187a2-50972455ecbff30c": {
+    "type": "short",
+    "answerKey": "Iron and nickel.",
+    "feedbackExplanation": "Earth’s core is chiefly metallic iron with nickel and smaller amounts of other elements. The printed manganese-silicate description is unsuitable for the core.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The printed matching list lacks an accurate entry. Name the two principal metals in Earth’s core directly."
+  },
+  "page-items-source-d87cb371f43187a2-a77e75799d616206": {
+    "type": "short",
+    "answerKey": "Add one calendar day.",
+    "feedbackExplanation": "Westward crossing of the International Date Line advances the calendar date by one day. Thus Monday becomes Tuesday at the crossing.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Express the rule as a date operation: when crossing the International Date Line westward, do you add or subtract one calendar day?"
+  },
+  "page-items-source-d87cb371f43187a2-43d4fcf755928f77": {
+    "type": "short",
+    "answerKey": "3.5 km².",
+    "feedbackExplanation": "An equivalent count of 14 full squares, each representing 0.25 km², gives 14 × 0.25 = 3.5 km². Combining partial squares is an approximate area method.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The original scale is malformed. For this supplementary SomaSmart exercise, take the mine as 14 equivalent grid squares and each square as 0.25 km². Calculate the ground area using these supplied practice measurements."
+  },
+  "page-items-source-e7880386a9723de1-88aa098fea5f9b18": {
+    "type": "short",
+    "answerKey": "A cold, dry continental climate. Under a strict Köppen calculation the printed values fit cold semi-arid climate, BSk.",
+    "feedbackExplanation": "The table has very cold winters, a 19.4°C warmest month, five months at least 10°C and 256.4 mm annual precipitation. It cannot be tundra, whose warmest month stays below 10°C. The data give a mean temperature near 0.31°C and just over 70% of precipitation in April–September; the Köppen dryness threshold is about 286 mm, so 256.4 mm is semi-arid.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Classify the printed numerical data, treating the Greenland place label as unreliable. Accept the school description cold, dry continental climate or cold semi-arid (BSk) with reasoning. Do not infer tundra from the place name alone."
+  },
+  "page-items-source-edb7b4b380899633-5be5790025c8a7ba": {
+    "type": "short",
+    "answerKey": "One centimetre represents 2.5 kilometres.",
+    "feedbackExplanation": "At 1:250,000, 1 cm represents 250,000 cm. Divide by 100,000 cm per kilometre to obtain 2.5 km.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "The representative fraction is missing from the original. For this supplementary SomaSmart exercise use RF 1:250,000 and express it as a statement scale. The RF is supplied practice data."
+  },
+  "page-items-source-f041cceff6adf8e7-4fa3bb3b79147d1f": {
+    "type": "short",
+    "answerKey": "Windward side.",
+    "feedbackExplanation": "The windward slope faces the incoming wind. The leeward slope faces away from it. None of the printed choices gives the standard windward term.",
+    "markingGuide": "Award full credit for the stated answer or an equivalent response supported by the explanation. Award half credit for a substantially correct method with a minor error.",
+    "practiceClarification": "Write the standard geographical name for a mountain side facing the incoming wind, instead of selecting an unsuitable printed alternative."
+  }
+}

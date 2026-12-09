@@ -1,0 +1,79 @@
+{
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q2-a": {
+    "type": "short",
+    "answerKey": "−0.23",
+    "feedbackExplanation": "Write 2.6 as 2.60, then subtract 2.83. Because 2.60 is smaller, the result is −0.23.",
+    "markingGuide": "Independent SomaSmart practice rubric. Write 2.6 as 2.60, then subtract 2.83. Because 2.60 is smaller, the result is −0.23.",
+    "practiceClarification": "Independent complete practice version: let x = 2.6 and y = 2.83 be terminating decimals. Find x − y. These variables and the expression supply the missing notation in the printed copy."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q3-b": {
+    "type": "short",
+    "answerKey": "x ∈ (−∞, −1) ∪ (1/2, ∞). Draw open circles at −1 and 1/2; shade left of −1 and right of 1/2.",
+    "feedbackExplanation": "The strict inequalities exclude both boundary values. The word “or” joins the two disjoint rays.",
+    "markingGuide": "Independent SomaSmart practice rubric. The strict inequalities exclude both boundary values. The word “or” joins the two disjoint rays.",
+    "practiceClarification": "For this independent practice version, supply the missing variable: represent x < −1 or x > 1/2 on a number line."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q3-c": {
+    "type": "short",
+    "answerKey": "√7 is one answer. −√7 also satisfies x² = 7.",
+    "feedbackExplanation": "Taking square roots gives x = ±√7. Seven is not a perfect square, so both roots are irrational. The question asks for any one of them.",
+    "markingGuide": "Independent SomaSmart practice rubric. Taking square roots gives x = ±√7. Seven is not a perfect square, so both roots are irrational. The question asks for any one of them.",
+    "practiceClarification": "For this independent practice version, supply a named unknown: find an irrational number x such that x² = 7. The source copy omits the base of the squared expression."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q6-a": {
+    "type": "short",
+    "answerKey": "5a : 2b = 2 : 1.",
+    "feedbackExplanation": "Cross-multiply to get 2a − b = −18a + 15b. Thus 20a = 16b and a : b = 4 : 5. Therefore 5a : 2b = 20 : 10 = 2 : 1. With a = 4k and b = 5k, the denominator is −k, so k must be nonzero.",
+    "markingGuide": "Independent SomaSmart practice rubric. Cross-multiply to get 2a − b = −18a + 15b. Thus 20a = 16b and a : b = 4 : 5. Therefore 5a : 2b = 20 : 10 = 2 : 1. With a = 4k and b = 5k, the denominator is −k, so k must be nonzero.",
+    "practiceClarification": "Independent complete practice version: if (2a − b)/(6a − 5b) = −3, find 5a : 2b. Assume the denominator is nonzero. These variables supply the missing printed glyphs."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q7-a": {
+    "type": "short",
+    "answerKey": "x = 2 or x = 4. Mark both solutions as filled points on the number line.",
+    "feedbackExplanation": "Require 3x − 5 ≥ 0. The cases 9 − 4x = 3x − 5 and 4x − 9 = 3x − 5 give x = 2 and x = 4. Substitution gives 1 = 1 and 7 = 7 respectively, confirming both solutions.",
+    "markingGuide": "Independent SomaSmart practice rubric. Require 3x − 5 ≥ 0. The cases 9 − 4x = 3x − 5 and 4x − 9 = 3x − 5 give x = 2 and x = 4. Substitution gives 1 = 1 and 7 = 7 respectively, confirming both solutions.",
+    "practiceClarification": "Independent complete practice version: solve |9 − 4x| = 3x − 5 and show the solutions on a number line. The source copy omits the variable glyphs."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q8-b": {
+    "type": "short",
+    "answerKey": "The simplified expression is −4x − 7y + 1. Coefficients: x has −4 and y has −7. There are three terms. The constant is 1.",
+    "feedbackExplanation": "Expand the numerator to 6x − 14y − 14x + 2 = −8x − 14y + 2. Dividing every term by 2 gives −4x − 7y + 1. Include each sign in its coefficient.",
+    "markingGuide": "Independent SomaSmart practice rubric. Expand the numerator to 6x − 14y − 14x + 2 = −8x − 14y + 2. Dividing every term by 2 gives −4x − 7y + 1. Include each sign in its coefficient.",
+    "practiceClarification": "Independent complete practice version: simplify [−2(−3x + 7y) − 14x + 2]/2. Then identify the coefficients of x and y, the number of terms and the constant. This explicit expression supplies the missing glyphs in the source."
+  },
+  "practice-dar-city-f1-2025-mathematics-cb72c35c422420ee-q9-b": {
+    "type": "short",
+    "answerKey": "3x + 5y − 14 = 0.",
+    "feedbackExplanation": "The reference gradient is −3/5. Use y − 1 = (−3/5)(x − 3). Multiply by 5 and rearrange to get 3x + 5y − 14 = 0. Substituting (3, 1) verifies the result.",
+    "markingGuide": "Independent SomaSmart practice rubric. The reference gradient is −3/5. Use y − 1 = (−3/5)(x − 3). Multiply by 5 and rearrange to get 3x + 5y − 14 = 0. Substituting (3, 1) verifies the result.",
+    "practiceClarification": "Independent complete practice version: find the line through (3, 1) with the same gradient as 3x + 5y = 6. Express it as Ax + By + C = 0. These symbols supply incomplete source notation."
+  },
+  "practice-morogoro-f1-2025-mathematics-8d6cdce416f1dfcd-q6-b": {
+    "type": "short",
+    "answerKey": "Formal ratio lengths are 28 cm, 14 cm and 7 cm. The largest is 28 cm and smallest is 7 cm. These cannot be triangle sides.",
+    "feedbackExplanation": "There are 7 shares, each 49 ÷ 7 = 7 cm. The lengths are 28, 14 and 7 cm. Since 14 + 7 = 21 < 28, the triangle inequality fails. Credit the ratio calculation and this validity check.",
+    "markingGuide": "Independent SomaSmart practice rubric. There are 7 shares, each 49 ÷ 7 = 7 cm. The lengths are 28, 14 and 7 cm. Since 14 + 7 = 21 < 28, the triangle inequality fails. Credit the ratio calculation and this validity check.",
+    "practiceClarification": "Clarified ratio-and-validity practice: divide 49 cm in the ratio 4 : 2 : 1, give the largest and smallest lengths, and check whether they form a triangle. The original calls them triangle sides despite inconsistent data."
+  },
+  "practice-morogoro-f1-2025-mathematics-8d6cdce416f1dfcd-q8-a-i": {
+    "type": "short",
+    "answerKey": "|24 − n| = 8, so n = 16 or n = 32. The two possible linear equations are 24 − n = 8 and n − 24 = 8.",
+    "feedbackExplanation": "A number 8 below 24 is 16; a number 8 above 24 is 32. Both differ from 24 by 8. A complete response identifies both possibilities.",
+    "markingGuide": "Independent SomaSmart practice rubric. A number 8 below 24 is 16; a number 8 above 24 is 32. Both differ from 24 by 8. A complete response identifies both possibilities.",
+    "practiceClarification": "Clarified practice interpretation: the absolute difference between 24 and the other number is 8. Give both possible linear equations and their solutions because the source does not specify the subtraction order."
+  },
+  "page-items-source-7a52a8429f24dd9e-5c63ecb0845f8025": {
+    "type": "short",
+    "answerKey": "All four can support entrepreneurship. Creativity develops ideas; risk management addresses uncertainty; curiosity finds needs and opportunities; commitment sustains effort.",
+    "feedbackExplanation": "These qualities serve different parts of creating and operating a venture. There is no reliable single exception in the original list. Credit a relevant explanation for each quality.",
+    "markingGuide": "Independent SomaSmart practice rubric. These qualities serve different parts of creating and operating a venture. There is no reliable single exception in the original list. Credit a relevant explanation for each quality.",
+    "practiceClarification": "Independent clarified practice: explain how creativity, risk management, curiosity and commitment each help an entrepreneur. The original asks for an exception, but its four choices all describe useful qualities."
+  },
+  "page-items-source-7a52a8429f24dd9e-943f569a67028b7b": {
+    "type": "short",
+    "answerKey": "Small-business entrepreneurship is one example, such as establishing a local shop. Social entrepreneurship is another, such as creating a venture to meet a social or environmental need.",
+    "feedbackExplanation": "A type identifies a category of venture or entrepreneurial activity. Optimism, risk taking and autonomy describe attitudes or characteristics. Credit an accurate category and a fitting example.",
+    "markingGuide": "Independent SomaSmart practice rubric. A type identifies a category of venture or entrepreneurial activity. Optimism, risk taking and autonomy describe attitudes or characteristics. Credit an accurate category and a fitting example.",
+    "practiceClarification": "Independent clarified practice: name one recognised type of entrepreneurship and give an example. The original options are entrepreneurship itself, optimism, risk taking and autonomy. None identifies a distinct type."
+  }
+}

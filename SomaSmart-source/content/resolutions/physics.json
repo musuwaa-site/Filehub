@@ -1,0 +1,310 @@
+{
+  "practice-moshi-dc-2026-physics-74559a7e0a8b9a75-q10-c-i": {
+    "type": "short",
+    "answerKey": "Vernier calipers are suitable. A properly graduated ruler can also measure the stated dimensions if its resolution meets the required precision.",
+    "feedbackExplanation": "Vernier calipers measure external dimensions using their outside jaws. The dimensions alone cannot prove which instrument the pupils actually used. Credit a suitable named instrument with a reason.",
+    "markingGuide": "Vernier calipers measure external dimensions using their outside jaws. The dimensions alone cannot prove which instrument the pupils actually used. Credit a suitable named instrument with a reason.",
+    "practiceClarification": "The original does not identify the instrument. For this practice response, name a suitable instrument for measuring the block and justify your choice."
+  },
+  "practice-necta-ftna-2025-physics-82d4ba0ae1a6bac4-q1-iv": {
+    "type": "short",
+    "answerKey": "Friction between hands and rope prevents slipping. Tension is the pulling force transmitted along the rope.",
+    "feedbackExplanation": "These describe different aspects of the same interaction. The hands exert contact forces on the rope, and the taut rope transmits tensile force. Credit either description when its role is explained correctly.",
+    "markingGuide": "These describe different aspects of the same interaction. The hands exert contact forces on the rope, and the taut rope transmits tensile force. Credit either description when its role is explained correctly.",
+    "practiceClarification": "Explain the roles of hand–rope friction and rope tension in the tug of war. The source wording permits both interpretations."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q1-iii": {
+    "type": "short",
+    "answerKey": "0.70 g/cm³, equivalent to 700 kg/m³.",
+    "feedbackExplanation": "Mass of liquid = 120 − 50 = 70 g. Density = mass/volume = 70/100 = 0.70 g/cm³. Multiply by 1,000 to express it in kg/m³.",
+    "markingGuide": "Mass of liquid = 120 − 50 = 70 g. Density = mass/volume = 70/100 = 0.70 g/cm³. Multiply by 1,000 to express it in kg/m³.",
+    "practiceClarification": "The referenced figures are missing. For this independent worked practice example, use an empty cylinder mass of 50 g, cylinder plus liquid mass of 120 g, and liquid volume of 100 cm³. Calculate the liquid density."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q1-ix": {
+    "type": "short",
+    "answerKey": "Re-examine, revise or reject the hypothesis.",
+    "feedbackExplanation": "A testable hypothesis must be consistent with reproducible evidence. If repeated reliable experiments contradict it, the hypothesis must be revised or rejected. A hypothesis does not become a law simply because it was tested.",
+    "markingGuide": "A testable hypothesis must be consistent with reproducible evidence. If repeated reliable experiments contradict it, the hypothesis must be revised or rejected. A hypothesis does not become a law simply because it was tested.",
+    "practiceClarification": "Respond in words: what should scientists do when a substantial body of reliable experimental evidence contradicts a hypothesis? The printed choices omit the dependable answer."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q8-a": {
+    "type": "short",
+    "answerKey": "Measurement compares a physical quantity with an agreed standard/unit to assign a numerical value.",
+    "feedbackExplanation": "Measurement compares a quantity with a chosen unit, giving a numerical magnitude and that unit.",
+    "markingGuide": "Measurement compares a quantity with a chosen unit, giving a numerical magnitude and that unit.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q8-b": {
+    "type": "short",
+    "answerKey": "Two: a numerical magnitude and a unit.",
+    "feedbackExplanation": "A value such as 5 m consists of the magnitude 5 and the unit metre.",
+    "markingGuide": "A value such as 5 m consists of the magnitude 5 and the unit metre.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q8-c": {
+    "type": "short",
+    "answerKey": "Metre rule; tape measure; vernier calipers; micrometer screw gauge.",
+    "feedbackExplanation": "Each named instrument measures a length. A tape suits long distances, a rule ordinary lengths, and calipers or a micrometer smaller dimensions.",
+    "markingGuide": "Each named instrument measures a length. A tape suits long distances, a rule ordinary lengths, and calipers or a micrometer smaller dimensions.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q8-d-i": {
+    "type": "short",
+    "answerKey": "Draw a weighted bulb with lead shot, an upright narrow stem and a marked density/relative-density scale.",
+    "feedbackExplanation": "A weighted bulb keeps the hydrometer upright. Its narrow stem and scale allow a liquid-density reading at the liquid surface. Credit a clear labelled drawing showing the bulb, ballast and graduated stem.",
+    "markingGuide": "A weighted bulb keeps the hydrometer upright. Its narrow stem and scale allow a liquid-density reading at the liquid surface. Credit a clear labelled drawing showing the bulb, ballast and graduated stem.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q8-d-ii": {
+    "type": "short",
+    "answerKey": "The displayed micrometer reads12.5mm+0.25mm=12.75mm=1.275cm.",
+    "feedbackExplanation": "The last exposed sleeve graduation is 12.5 mm and the reference line meets thimble division 25. Add 0.25 mm to get 12.75 mm, then divide by 10 to obtain centimetres.",
+    "markingGuide": "The last exposed sleeve graduation is 12.5 mm and the reference line meets thimble division 25. Add 0.25 mm to get 12.75 mm, then divide by 10 to obtain centimetres.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-a-i": {
+    "type": "short",
+    "answerKey": "The gravitational force on a body, approximately its spring-balance reading in air when buoyancy is negligible.",
+    "feedbackExplanation": "Real weight is gravitational force, W = mg. It is distinct from the support force recorded when buoyancy or acceleration changes the apparent weight.",
+    "markingGuide": "Real weight is gravitational force, W = mg. It is distinct from the support force recorded when buoyancy or acceleration changes the apparent weight.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-a-ii": {
+    "type": "short",
+    "answerKey": "The support force or measured weight in a given situation; in an immersed-body example, actual weight minus buoyant upthrust.",
+    "feedbackExplanation": "For apparent weight, a balance measures the support force. When a stationary body is immersed, upthrust reduces that reading below mg.",
+    "markingGuide": "For apparent weight, a balance measures the support force. When a stationary body is immersed, upthrust reduces that reading below mg.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-a-ii-energy": {
+    "type": "short",
+    "answerKey": "The capacity to do work.",
+    "feedbackExplanation": "Energy measures the capacity to do work or cause change, and its SI unit is the joule.",
+    "markingGuide": "Energy measures the capacity to do work or cause change, and its SI unit is the joule.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-a-iv": {
+    "type": "short",
+    "answerKey": "Anything that has mass and occupies space.",
+    "feedbackExplanation": "Mass and occupation of space are the defining properties used for matter in this course.",
+    "markingGuide": "Mass and occupation of space are the defining properties used for matter in this course.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-a-v": {
+    "type": "short",
+    "answerKey": "An apparent shift/readout error from viewing a scale or object from an inappropriate angle rather than along the correct line of sight.",
+    "feedbackExplanation": "A scale reading changes with viewing angle if the pointer and scale are separated. Looking perpendicular to the scale reduces this error.",
+    "markingGuide": "A scale reading changes with viewing angle if the pointer and scale are separated. Looking perpendicular to the scale reduces this error.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "practice-morogoro-f1-2025-physics-fdf35496ef2658db-q9-b": {
+    "type": "short",
+    "answerKey": "Fundamental quantities are independent base quantities, e.g. mass,length,time. Derived quantities are defined from base quantities, e.g. density(mass/volume),velocity(length/time),force(mass×acceleration).",
+    "feedbackExplanation": "Base quantities are chosen independently. Derived quantities are combinations of them, such as density = mass/volume, speed = length/time and force = mass × acceleration.",
+    "markingGuide": "Base quantities are chosen independently. Derived quantities are combinations of them, such as density = mass/volume, speed = length/time and force = mass × acceleration.",
+    "practiceClarification": "Answer the printed question. SomaSmart uses an independent practice rubric because the source marking totals are inconsistent."
+  },
+  "page-items-source-17f8c44c1462848b-e77d81d44887eac7": {
+    "type": "short",
+    "answerKey": "Zero acceleration, provided velocity remains constant in both magnitude and direction.",
+    "feedbackExplanation": "Acceleration is the change in velocity per unit time. Constant speed along a curved path still involves acceleration because direction changes.",
+    "markingGuide": "Acceleration is the change in velocity per unit time. Constant speed along a curved path still involves acceleration because direction changes.",
+    "practiceClarification": "Clarified practice condition: an object moves at constant speed along a straight line without reversing direction. State its acceleration and explain why."
+  },
+  "page-items-source-1de1c6507c0b90d5-509bf662f2c982a9": {
+    "type": "short",
+    "answerKey": "Electrical resistance.",
+    "feedbackExplanation": "Resistance R = V/I and its SI unit is the ohm (Ω). Conductance is the reciprocal of resistance and is measured in siemens.",
+    "markingGuide": "Resistance R = V/I and its SI unit is the ohm (Ω). Conductance is the reciprocal of resistance and is measured in siemens.",
+    "practiceClarification": "Name the quantity measured in ohms. The correct quantity is absent from the printed choices."
+  },
+  "page-items-source-1de1c6507c0b90d5-f4f48edc3c6953bd": {
+    "type": "short",
+    "answerKey": "3,150 J.",
+    "feedbackExplanation": "Use W = mgh = 45 × 10 × 7 = 3,150 J. The five seconds would be needed for power, giving 630 W, and does not change the work.",
+    "markingGuide": "Use W = mgh = 45 × 10 × 7 = 3,150 J. The five seconds would be needed for power, giving 630 W, and does not change the work.",
+    "practiceClarification": "Treat the stated 45 kg as the boy’s mass and use g = 10 m/s². Calculate his gain in gravitational potential energy on rising 7 m. Supply the numerical answer because the printed options are incorrect."
+  },
+  "page-items-source-1de1c6507c0b90d5-5c63ecb0845f8025": {
+    "type": "short",
+    "answerKey": "Charging by induction and charging by conduction are both valid methods.",
+    "feedbackExplanation": "Conduction transfers charge through contact. Induction redistributes charges and, with grounding where needed, can charge a conductor without contact with the inducing charged object.",
+    "markingGuide": "Conduction transfers charge through contact. Induction redistributes charges and, with grounding where needed, can charge a conductor without contact with the inducing charged object.",
+    "practiceClarification": "Identify both valid charging methods in the printed options and briefly distinguish them."
+  },
+  "page-items-source-1de1c6507c0b90d5-943f569a67028b7b": {
+    "type": "short",
+    "answerKey": "Isolate the power source safely, call emergency services, and obtain urgent medical assessment. Do not touch someone who is still in contact with live electricity. If they are unresponsive and not breathing normally, follow the emergency dispatcher’s CPR instructions and use an AED if available.",
+    "feedbackExplanation": "Electrical current can injure the rescuer as well as the casualty. Resuscitation depends on the person’s condition, so unconditional artificial respiration is unsuitable as a general instruction.",
+    "markingGuide": "Electrical current can injure the rescuer as well as the casualty. Resuscitation depends on the person’s condition, so unconditional artificial respiration is unsuitable as a general instruction.",
+    "practiceClarification": "Give safe initial actions for an electric-shock casualty. Replace the original single-choice task with a short safety response, because the action depends on the casualty’s breathing and the electrical hazard."
+  },
+  "page-items-source-1de1c6507c0b90d5-e77d81d44887eac7": {
+    "type": "short",
+    "answerKey": "Newton’s third law describes the equal-and-opposite forces during collision. Conservation of total momentum describes the overall momentum of an isolated colliding system.",
+    "feedbackExplanation": "The two statements are compatible. External force must be negligible for total momentum to be conserved; the interaction forces within the system form equal-and-opposite pairs.",
+    "markingGuide": "The two statements are compatible. External force must be negligible for total momentum to be conserved; the interaction forces within the system form equal-and-opposite pairs.",
+    "practiceClarification": "Explain how both Newton’s third law and conservation of momentum apply to an isolated collision rather than choosing one of the two valid printed alternatives."
+  },
+  "page-items-source-1de1c6507c0b90d5-50972455ecbff30c": {
+    "type": "short",
+    "answerKey": "A magnetic field line is a representation whose tangent gives the direction of the field, conventionally the direction a north test pole would move. Closely spaced lines indicate a stronger field.",
+    "feedbackExplanation": "Field lines are a way to represent the magnetic field rather than physical strings in space. Direction and relative spacing convey information about the field.",
+    "markingGuide": "Field lines are a way to represent the magnetic field rather than physical strings in space. Direction and relative spacing convey information about the field.",
+    "practiceClarification": "Define a magnetic field line in words. The printed matching list lacks a suitable definition."
+  },
+  "page-items-source-1de1c6507c0b90d5-41e919b4d35be541": {
+    "type": "short",
+    "answerKey": "Impulse, measured in N·s.",
+    "feedbackExplanation": "Impulse = force × time = change in momentum. Thus its units are newton seconds, equivalent to kg·m/s. N/s is a different unit.",
+    "markingGuide": "Impulse = force × time = change in momentum. Thus its units are newton seconds, equivalent to kg·m/s. N/s is a different unit.",
+    "practiceClarification": "Corrected practice unit: identify the quantity measured in newton seconds (N·s), replacing the printed Newton/second."
+  },
+  "page-items-source-1de1c6507c0b90d5-64abcd1731fe83fe": {
+    "type": "short",
+    "answerKey": "A wheelbarrow or a nutcracker.",
+    "feedbackExplanation": "In a second-class lever the load lies between the fulcrum and the effort. In a wheelbarrow the wheel axle is the fulcrum, the contents are the load, and lifting the handles supplies effort.",
+    "markingGuide": "In a second-class lever the load lies between the fulcrum and the effort. In a wheelbarrow the wheel axle is the fulcrum, the contents are the load, and lifting the handles supplies effort.",
+    "practiceClarification": "Give one example of a second-class lever and identify the positions of load, fulcrum and effort. The printed matching choices omit a correct example."
+  },
+  "page-items-source-1de1c6507c0b90d5-75c46587f3d7022e": {
+    "type": "short",
+    "answerKey": "10 s for the supplied practice initial speed of 18 m/s. In general, t = u/1.8.",
+    "feedbackExplanation": "Using v = u + at, set final speed v = 0 and acceleration a = −1.8 m/s². Hence t = 18/1.8 = 10 s.",
+    "markingGuide": "Using v = u + at, set final speed v = 0 and acceleration a = −1.8 m/s². Hence t = 18/1.8 = 10 s.",
+    "practiceClarification": "The original omits initial speed. For this independent practice calculation, suppose the locomotive initially travels at 18 m/s, slows uniformly at 1.8 m/s², and stops. Find the stopping time."
+  },
+  "page-items-source-34eec3c15ad4699d-5c63ecb0845f8025": {
+    "type": "short",
+    "answerKey": "Its mean density equals the liquid density and its weight is balanced by upthrust.",
+    "feedbackExplanation": "For an egg stationary while fully immersed, upthrust equals weight. Since displaced liquid volume equals egg volume, ρliquid Vg = ρegg Vg and the densities are equal.",
+    "markingGuide": "For an egg stationary while fully immersed, upthrust equals weight. Since displaced liquid volume equals egg volume, ρliquid Vg = ρegg Vg and the densities are equal.",
+    "practiceClarification": "Explain both the density and force conclusions for an egg stationary while fully immersed in the middle of a liquid. Both printed C and D describe valid conclusions."
+  },
+  "page-items-source-34eec3c15ad4699d-943f569a67028b7b": {
+    "type": "short",
+    "answerKey": "Both liquid density and depth, for fixed gravitational field strength.",
+    "feedbackExplanation": "Gauge pressure in a stationary liquid is p = ρgh. Increasing either ρ or h increases pressure; vessel surface area does not appear in the formula.",
+    "markingGuide": "Gauge pressure in a stationary liquid is p = ρgh. Increasing either ρ or h increases pressure; vessel surface area does not appear in the formula.",
+    "practiceClarification": "Identify all relevant quantities among the printed options and use p = ρgh to explain your answer."
+  },
+  "page-items-source-34eec3c15ad4699d-41e919b4d35be541": {
+    "type": "short",
+    "answerKey": "Gravitational field strength g, measured in N/kg.",
+    "feedbackExplanation": "Weight W is the gravitational force on a body. Dividing by mass gives W/m = g. The same numerical value of g may be expressed in m/s².",
+    "markingGuide": "Weight W is the gravitational force on a body. Dividing by mass gives W/m = g. The same numerical value of g may be expressed in m/s².",
+    "practiceClarification": "Clarified matching replacement: identify the gravitational force per unit mass and give its unit. The original list omits the appropriate quantity."
+  },
+  "page-items-source-34eec3c15ad4699d-c4d7abf67d6d0265": {
+    "type": "short",
+    "answerKey": "320 J/(kg·K).",
+    "feedbackExplanation": "Use m = 0.040 kg, ΔT = 30 − 5 = 25 K, and c = Q/(mΔT) = 320/(0.040 × 25) = 320 J/(kg·K).",
+    "markingGuide": "Use m = 0.040 kg, ΔT = 30 − 5 = 25 K, and c = Q/(mΔT) = 320/(0.040 × 25) = 320 J/(kg·K).",
+    "practiceClarification": "The printed warming direction conflicts with its temperatures. For this independent corrected practice version, a 40 g metal piece absorbs 320 J while warming from 5°C to 30°C. Find its specific heat capacity."
+  },
+  "page-items-source-4412551423301ab8-20e12ecc699f2719": {
+    "type": "short",
+    "answerKey": "Five images.",
+    "feedbackExplanation": "For two plane mirrors inclined at 60°, the standard image-count relation gives N = 360°/60° − 1 = 6 − 1 = 5.",
+    "markingGuide": "For two plane mirrors inclined at 60°, the standard image-count relation gives N = 360°/60° − 1 = 6 − 1 = 5.",
+    "practiceClarification": "Give the number of images in words or numerals. The printed alternatives omit 5."
+  },
+  "page-items-source-67bce258decc0628-509bf662f2c982a9": {
+    "type": "short",
+    "answerKey": "Current and viscosity are not themselves the ordinary mechanical effects of an applied force. Stretching is an effect on shape; attraction describes a force interaction.",
+    "feedbackExplanation": "Typical mechanical effects of force include changing speed, direction or shape. Viscosity is a fluid property, while electric current is charge flow. The original offers more than one plausible exception.",
+    "markingGuide": "Typical mechanical effects of force include changing speed, direction or shape. Viscosity is a fluid property, while electric current is charge flow. The original offers more than one plausible exception.",
+    "practiceClarification": "Explain which printed choices are properties or electrical phenomena rather than ordinary changes of shape or motion produced by a mechanical force."
+  },
+  "page-items-source-67bce258decc0628-2f19716e68afe18c": {
+    "type": "short",
+    "answerKey": "A metre rule or a suitable tape measure.",
+    "feedbackExplanation": "A metre rule marked in millimetres can measure a 30 cm block. Suitable calipers with sufficient range could also be used; the original measurements do not uniquely identify what was actually used.",
+    "markingGuide": "A metre rule marked in millimetres can measure a 30 cm block. Suitable calipers with sufficient range could also be used; the original measurements do not uniquely identify what was actually used.",
+    "practiceClarification": "The instrument is unspecified in the source. For the independent practice responses 6(a)–(d), assume a metre rule graduated every 1 mm with no zero error."
+  },
+  "page-items-source-67bce258decc0628-17efd480b7af4c65": {
+    "type": "short",
+    "answerKey": "Resolution = 1 mm, equivalent to 0.1 cm.",
+    "feedbackExplanation": "Resolution is the smallest scale increment. Accuracy is closeness to the true value and cannot be guaranteed solely by the scale spacing. Credit a response that distinguishes these.",
+    "markingGuide": "Resolution is the smallest scale increment. Accuracy is closeness to the true value and cannot be guaranteed solely by the scale spacing. Credit a response that distinguishes these.",
+    "practiceClarification": "Using the supplied 1 mm rule, state its resolution. The printed term accuracy is replaced with resolution for this independent practice response."
+  },
+  "page-items-source-67bce258decc0628-6d19733e9b519a4d": {
+    "type": "short",
+    "answerKey": "An estimated reading uncertainty of ±0.5 mm, equivalent to ±0.05 cm.",
+    "feedbackExplanation": "For this exercise use half the smallest scale division as a simple reading-uncertainty estimate: 1 mm/2 = 0.5 mm. This is not a universal calibration error.",
+    "markingGuide": "For this exercise use half the smallest scale division as a simple reading-uncertainty estimate: 1 mm/2 = 0.5 mm. This is not a universal calibration error.",
+    "practiceClarification": "Independent practice convention: estimate reading uncertainty as half the 1 mm smallest division. Calculate the uncertainty in millimetres and centimetres."
+  },
+  "page-items-source-67bce258decc0628-3dfd4e5f73df6e3b": {
+    "type": "short",
+    "answerKey": "30.0 cm, with estimated reading uncertainty ±0.05 cm under the supplied assumptions.",
+    "feedbackExplanation": "Convert 0.300 m to 30.0 cm. With zero error assumed absent, no correction is subtracted. The uncertainty estimate accompanies the measured value; it does not establish an exactly known true length.",
+    "markingGuide": "Convert 0.300 m to 30.0 cm. With zero error assumed absent, no correction is subtracted. The uncertainty estimate accompanies the measured value; it does not establish an exactly known true length.",
+    "practiceClarification": "Independent practice values: take the indicated length as 0.300 m using the 1 mm rule with no zero error. Convert the measured length to centimetres and report the uncertainty found in 6(c)."
+  },
+  "page-items-source-67bce258decc0628-d5a51bc9d5476a5c": {
+    "type": "short",
+    "answerKey": "7.88 mm.",
+    "feedbackExplanation": "Thimble contribution = 38 × 0.01 mm = 0.38 mm. Add the supplied sleeve reading: 7.50 + 0.38 = 7.88 mm.",
+    "markingGuide": "Thimble contribution = 38 × 0.01 mm = 0.38 mm. Add the supplied sleeve reading: 7.50 + 0.38 = 7.88 mm.",
+    "practiceClarification": "The original scan does not resolve the sleeve edge clearly. Independent reading exercise: sleeve reading 7.50 mm, aligned thimble division 38, least count 0.01 mm, zero error 0. Find the reading."
+  },
+  "page-items-source-67bce258decc0628-84a9924378659f98": {
+    "type": "short",
+    "answerKey": "17.83 mm.",
+    "feedbackExplanation": "Thimble contribution = 33 × 0.01 mm = 0.33 mm. Add the supplied sleeve reading: 17.50 + 0.33 = 17.83 mm.",
+    "markingGuide": "Thimble contribution = 33 × 0.01 mm = 0.33 mm. Add the supplied sleeve reading: 17.50 + 0.33 = 17.83 mm.",
+    "practiceClarification": "Independent reading exercise for the second indistinct drawing: sleeve reading 17.50 mm, aligned thimble division 33, least count 0.01 mm, zero error 0. Find the reading."
+  },
+  "page-items-source-6bdac1b165c6b6df-6dd295c5c4e61d53": {
+    "type": "short",
+    "answerKey": "Mechanical work is transferred into deformation, fracture and some thermal energy during splitting.",
+    "feedbackExplanation": "The axe does work on the wood. Some energy goes into separating fibres and creating fracture surfaces, with some dissipated as heat and sound. Burning would instead release chemical energy, but that is a different process.",
+    "markingGuide": "The axe does work on the wood. Some energy goes into separating fibres and creating fracture surfaces, with some dissipated as heat and sound. Burning would instead release chemical energy, but that is a different process.",
+    "practiceClarification": "The phrase “wood sprinting” is unclear. For this independent practice response, interpret the process as splitting wood with an axe and describe the energy transfer."
+  },
+  "page-items-source-817d378b48f73ba6-9ad30b91f13abaa3": {
+    "type": "short",
+    "answerKey": "The Moon has much weaker surface gravity and a lower escape speed than Earth, so gas can escape more readily and it cannot retain a substantial atmosphere over long periods.",
+    "feedbackExplanation": "The Moon’s small mass leads to weak gravitational binding. Gas-particle speeds and loss processes can remove its gases. The universal gravitational constant G itself is unchanged.",
+    "markingGuide": "The Moon’s small mass leads to weak gravitational binding. Gas-particle speeds and loss processes can remove its gases. The universal gravitational constant G itself is unchanged.",
+    "practiceClarification": "Explain in words why the Moon cannot retain a substantial atmosphere. The source’s alternatives do not state the gravitational reason accurately."
+  },
+  "page-items-source-887f9f64255ec06f-2eb620c81d3344e4": {
+    "type": "short",
+    "answerKey": "Density = mass ÷ volume, or ρ = m/V.",
+    "feedbackExplanation": "A mathematical statement expresses a quantitative relationship between measured quantities. For volume density, the denominator is volume rather than area.",
+    "markingGuide": "A mathematical statement expresses a quantitative relationship between measured quantities. For volume density, the denominator is volume rather than area.",
+    "practiceClarification": "Write a correct mathematical relation for the density of a substance. The printed density-per-area choice is corrected explicitly in this practice prompt."
+  },
+  "page-items-source-9c800a621d7d50a1-23a1b3144522c078": {
+    "type": "short",
+    "answerKey": "Repeated contradictory evidence calls for revising or rejecting the hypothesis; consistent support can strengthen confidence in a hypothesis and contribute to a wider explanation.",
+    "feedbackExplanation": "A hypothesis is a testable proposed explanation. The action depends on whether evidence supports or contradicts it; a theory and a law are not simply automatic successive grades of a hypothesis.",
+    "markingGuide": "A hypothesis is a testable proposed explanation. The action depends on whether evidence supports or contradicts it; a theory and a law are not simply automatic successive grades of a hypothesis.",
+    "practiceClarification": "The source combines two opposite evidence outcomes. Explain separately what scientists should do when reliable evidence contradicts a hypothesis and when it consistently supports one."
+  },
+  "page-items-source-9c800a621d7d50a1-5be5790025c8a7ba": {
+    "type": "short",
+    "answerKey": "Zero error = −0.3 mm; zero correction = +0.3 mm.",
+    "feedbackExplanation": "For a negative zero error, subtract the coinciding vernier division from the total divisions and multiply by the least count: −(10 − 7) × 0.1 mm = −0.3 mm. Correct readings by subtracting this error.",
+    "markingGuide": "For a negative zero error, subtract the coinciding vernier division from the total divisions and multiply by the least count: −(10 − 7) × 0.1 mm = −0.3 mm. Correct readings by subtracting this error.",
+    "practiceClarification": "The original hand-drawn coincidence is unclear. Independent practice values: jaws closed, vernier zero lies left of main-scale zero, a 10-division vernier has least count 0.1 mm, and its seventh division coincides with a main-scale line. Find zero error and zero correction."
+  },
+  "page-items-source-ae8bdba961b173b9-509bf662f2c982a9": {
+    "type": "short",
+    "answerKey": "Newton’s third law explains the equal-and-opposite interaction forces; conservation of total momentum explains the opposite momentum changes when external impulse is negligible.",
+    "feedbackExplanation": "The interaction transfers momentum within the system while its total momentum is conserved. Both printed C and D are physically relevant.",
+    "markingGuide": "The interaction transfers momentum within the system while its total momentum is conserved. Both printed C and D are physically relevant.",
+    "practiceClarification": "Explain how both Newton’s third law and momentum conservation account for recoil. A qualitative explanation is sufficient."
+  },
+  "page-items-source-ae8bdba961b173b9-75c46587f3d7022e": {
+    "type": "short",
+    "answerKey": "Acceleration = 9.6 m/s²; acceleration during braking = −4.8 m/s², so the deceleration magnitude is 4.8 m/s².",
+    "feedbackExplanation": "First stage: a = (480 − 0)/50 = 9.6 m/s². Braking stage: a = (0 − 480)/100 = −4.8 m/s².",
+    "markingGuide": "First stage: a = (480 − 0)/50 = 9.6 m/s². Braking stage: a = (0 − 480)/100 = −4.8 m/s².",
+    "practiceClarification": "The original omits a usable intermediate speed. Independent clarified practice version: a car starts from rest, reaches 480 m/s uniformly in 50 s, then comes to rest uniformly in 100 s. Compute the acceleration in each stage. These are mathematical practice values rather than typical road speeds."
+  }
+}
